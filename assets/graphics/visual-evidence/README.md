@@ -34,3 +34,7 @@ Read this index and [the cross-workspace handoff](../../../docs/design/visual_ev
 ### VE-005 pilot review
 
 Entry 089 records Flat pilot VIS-ERL-FLAT-FMO-PILOT-001 (job 375880). Original PNG and meshes remain on Magnolia; uploaded review copy differs in hash from original. No PNG master committed yet. Keep original and design derivatives separate. The visual preview is consistent with the numerical localization result; refine spacing, molecule size, depth/occlusion and fragment labels for the comparative figure. Slipped/Edge surfaces and shared alignment remain pending.
+
+### VE-005 archive reconciliation and comparative release
+
+Entry 090: original Flat PNG confirmed byte-identical in Magnolia, Windows Downloads and local C:\GQD scientific archive (SHA256 a54bc1169433ae4365c4b61b977baf880beacd6bc1701497bc1de41337f49f6f). Review derivative remains separate. Original binary not yet tracked on GitHub. Comparative analysis VIS-ERL-FMO-COMPARISON-001 released: two six-panel PNGs with shared carrier registration and absolute isovalues; execution and final visual review pending.

@@ -345,3 +345,7 @@ Core and expanded visualization environment imports accepted (Entries 087–088)
 
 ### Gate 6D pilot execution and review — 2026-11-30
 Flat rendering job 375880 completed 0:0 and all four signed meshes passed extraction and boundary checks. Preliminary visual review of uploaded derivative passed; original Magnolia PNG SHA256 a54bc1169433ae4365c4b61b977baf880beacd6bc1701497bc1de41337f49f6f differs from uploaded copy SHA256 f436dc3a11a59a0f28c3d0b79ca7458a54dbe0a411c308ef4dd29e04bb9f1918. Preserve original, verify local copy, and distinguish review derivative from archive master. See Entry 089. Comparative renderer requires shared carrier registration and bounds; production release and integrated closure pending. No rerun of Flat cubegen or pilot required.
+
+
+### Gate 6D comparative release — 2026-11-30
+Local original PNG hash reconciliation PASS (Entry 090). RELEASE VIS-ERL-FMO-COMPARISON-001 via scripts/render_erlotinib_fmo_comparison.py and scripts/run_erlotinib_fmo_comparison_magnolia.slurm. Verify all pilot output and cube hashes, reuse Flat meshes/frame, extract Slipped/Edge at +/-0.020 au, align matching 54 basal carbons by rigid proper rotation to Flat, review limit 0.5 A RMSD, use shared bounds and camera. HOLD final scientific visual acceptance and integrated descriptor closure until execution evidence and PNG review. No quantum reruns.
