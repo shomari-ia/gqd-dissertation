@@ -10,7 +10,7 @@ Shared handoff between **GQD Workflow & Journal** (scientific authority) and **C
 | VE-002 | [Geometric orbital partition](orbital_partition_concept.svg) | Concept schematic; design draft | Gate 6C; method explanation only; no computed orbital surface |
 | VE-003 | [Formula and terminology library](formula_library.md) | Teaching/method reference | Methods and oral defense; check final notation against methods chapter |
 | VE-004 | [Erlotinib data and figure roadmap](erlotinib_figure_roadmap.md) | Evidence-linked design queue | Energetics, contacts, charge, NCI/RDG, QTAIM, orbital QC and future spatial surfaces |
-| VE-005 | Actual three-pose HOMO/LUMO surfaces | Pending source-derived rendering | Six accepted cubes on Magnolia; matched absolute isovalue, sign colors, camera and representation; no fabricated surfaces |
+| VE-005 | Actual three-pose HOMO/LUMO surfaces | Flat pilot executed; preliminary visual review passed; archive identity and comparative rendering pending | Six accepted cubes on Magnolia; matched absolute isovalue, sign colors, camera and representation; no fabricated surfaces |
 | VE-006 | Actual NCI scatter and isosurfaces | Pending source-derived rendering | Critic2 .dat and cubes; matched RDG isovalue and signed-density scale; no synthetic plot |
 
 | VE-007 | [Frontier orbital spatial distribution](erlotinib_fmo_spatial_distribution.svg) | Data-derived design draft | [Accepted numerical localization table](../../../calculations/phase1_dft/descriptors/orbitals/results/erlotinib_fmo_localization_accepted_v01.tsv); SE-ERL-012 / Entry 086; 0–100% scale |
@@ -30,3 +30,7 @@ Shared handoff between **GQD Workflow & Journal** (scientific authority) and **C
 ## Creative Workspace entry point
 
 Read this index and [the cross-workspace handoff](../../../docs/design/visual_evidence_handoff.md). Start with VE-001 and VE-002, then develop the roadmap with source-linked figures. Gate 6C numerical localization is accepted (Entry 086); actual surfaces VE-005 and final integrated review remain pending.
+
+### VE-005 pilot review
+
+Entry 089 records Flat pilot VIS-ERL-FLAT-FMO-PILOT-001 (job 375880). Original PNG and meshes remain on Magnolia; uploaded review copy differs in hash from original. No PNG master committed yet. Keep original and design derivatives separate. The visual preview is consistent with the numerical localization result; refine spacing, molecule size, depth/occlusion and fragment labels for the comparative figure. Slipped/Edge surfaces and shared alignment remain pending.

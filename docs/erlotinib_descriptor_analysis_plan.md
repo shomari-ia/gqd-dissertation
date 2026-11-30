@@ -341,3 +341,7 @@ PASS for geometric spatial localization proxy. SE-ERL-012 / Entry 086. All six o
 
 ## Gate 6D — Actual molecular orbital rendering
 Core and expanded visualization environment imports accepted (Entries 087–088). RELEASE Flat rendering pilot VIS-ERL-FLAT-FMO-PILOT-001; use accepted cube hashes, both signs at |psi|=0.020 au, complete affine grid transform and shared within-pose camera bounds. Render via validated Agg backend; VTK offscreen capability still untested. Pilot visual review and common cross-pose registration required before production and integrated closure. No SCF or cubegen reruns.
+
+
+### Gate 6D pilot execution and review — 2026-11-30
+Flat rendering job 375880 completed 0:0 and all four signed meshes passed extraction and boundary checks. Preliminary visual review of uploaded derivative passed; original Magnolia PNG SHA256 a54bc1169433ae4365c4b61b977baf880beacd6bc1701497bc1de41337f49f6f differs from uploaded copy SHA256 f436dc3a11a59a0f28c3d0b79ca7458a54dbe0a411c308ef4dd29e04bb9f1918. Preserve original, verify local copy, and distinguish review derivative from archive master. See Entry 089. Comparative renderer requires shared carrier registration and bounds; production release and integrated closure pending. No rerun of Flat cubegen or pilot required.
