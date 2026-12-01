@@ -11,3 +11,5 @@ The canonical visual index is [assets/graphics/visual-evidence/README.md](../../
 **Current checkpoint:** Gate 6B closed; Gate 6C numerical result accepted (SE-ERL-012 / Entry 086); VE-007/VE-008 archived, actual molecular surfaces pending. Quantum run count remains 38. No scientific input or analysis script changes.
 
 **2026-11-30 update:** Flat actual orbital pilot execution and preliminary visual review passed (Entries 089–090). Original PNG is byte-verified in the local scientific archive and Magnolia; GitHub holds the reference and provenance, not the PNG binary. Three-pose matched comparative rendering released, pending execution and visual review. Use actual source-derived surfaces, not artwork, for scientific panels.
+
+**2026-12-01 execution strategy:** [Dual-path execution strategy](../dual_path_execution_strategy.md) separates authoritative Magnolia scientific work from a proposed lightweight local visualization path. Local environment qualification is pending; source hashes, scientific geometry, visual QC and immutable masters remain mandatory. Current job 380313 stays on Magnolia unchanged.
