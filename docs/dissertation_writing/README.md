@@ -19,3 +19,19 @@ Cross-workspace coordination: Workflow & Journal controls acceptance and provena
 ## Writing packet index
 
 - [DWSI-ERL-001 — Frontier molecular orbital spatial distribution](DWSI-ERL-001_frontier_orbitals.md) — working manuscript draft, Gate 6C/6D.
+
+
+## Backfill v1.0 — 2026-12-02
+
+Initial drafts DWSI-002 through DWSI-011, based on accepted repository evidence and synchronized to the user's existing DWSI manuscript bank. Chapter numbering and citation bibliography provisional; NCI/QTAIM captions remain proposed until visualization; integrated interpretation provisional. Do not interpret manuscript drafts as new scientific acceptance or authorization.
+
+- [DWSI-002 — Carrier selection and COOH functionalization](DWSI-002_carrier_selection.md)
+- [DWSI-003 — Isolated drug baseline validation](DWSI-003_isolated_drug_baselines.md)
+- [DWSI-004 — Erlotinib adsorption geometry and stability](DWSI-004_erlotinib_adsorption_geometry.md)
+- [DWSI-005 — BSSE correction and adsorption energetics](DWSI-005_bsse_energetics.md)
+- [DWSI-006 — Independent M06-2X energetic validation](DWSI-006_m062x_validation.md)
+- [DWSI-007 — Interfragment contact geometry](DWSI-007_contact_geometry.md)
+- [DWSI-008 — Hirshfeld and Hirshfeld-I charge redistribution](DWSI-008_hirshfeld_charges.md)
+- [DWSI-009 — NCI/RDG interaction analysis](DWSI-009_nci_rdg.md)
+- [DWSI-010 — Targeted QTAIM characterization](DWSI-010_qtaim.md)
+- [DWSI-011 — Integrated Erlotinib adsorption interpretation](DWSI-011_integrated_erlotinib.md)
