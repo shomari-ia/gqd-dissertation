@@ -570,3 +570,8 @@ The controlled gas-phase Counterpoise BSSE correction is also resolved. Slipped 
 The M06-2X/6-311+G(d,p), SMD-water validation is now resolved. Method-matched electronic binding energies are Slipped=-37.074, Flat=-36.029, and Edge=-8.335 kcal/mol. M06-2X independently confirms Flat and Slipped as a near-degenerate low-energy pair with Slipped nominally favored, while Edge remains substantially less favorable.
 
 The next authorized scientific stage is the controlled electronic/noncovalent interaction descriptor package, after which the Erlotinib Phase I evidence package can be finalized before advancement to Gefitinib.
+
+
+## 18. Dissertation Writing & Scientific Interpretation (DWSI)
+
+At major accepted milestones, produce the versioned manuscript-writing packet defined in [DWSI v1.0](dissertation_writing/README.md). Include evidence, provisional chapter placement, methods/results prose, verified literature, captions and limitations as appropriate. Writing is downstream of acceptance and does not authorize new calculations. Gate 6D closed at Entry 093; next NCI/RDG visualization source audit pending. No changes to the production computational method or legacy construction workflow in this update.

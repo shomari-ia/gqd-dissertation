@@ -353,3 +353,7 @@ Local original PNG hash reconciliation PASS (Entry 090). RELEASE VIS-ERL-FMO-COM
 
 ### Gate 6D execution and scientific review — 2026-12-01
 PASS: job 380313, all 13 remote output hashes, 12 signed meshes, proper carrier registration (RMSD <0.062 A), common scale and scientific visual review of both uploaded derivatives. See Entry 092. Windows archive verification and final administrative closure remain pending; do not interpret the uploaded PNG hash difference as local corruption. No further orbital calculations or comparative rerender required for scientific review. Publication styling is a separate derivative task.
+
+
+### Gate 6D closure — 2026-12-01
+PASS/CLOSED: remote and Windows manifest plus all 13 comparative artifacts verified, scientific visual review passed (Entries 092–093). Binary Git archival and publication styling separate. DWSI-ERL-001 manuscript draft recorded. Next: audit retained NCI/RDG source files for visualization before releasing renderer. Do not use Gate 4 grid-normalized fractions as spatial extent ratios or extrema as quantitative interaction strength; earlier such wording is superseded pending corrected integrated synthesis. No new quantum runs.

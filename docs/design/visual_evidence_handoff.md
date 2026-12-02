@@ -16,3 +16,5 @@ The canonical visual index is [assets/graphics/visual-evidence/README.md](../../
 
 
 **2026-12-01 comparative review:** Entry 092 records execution, remote artifact verification and scientific visual review PASS for both actual three-pose orbital panels. VE-005 is scientifically reviewed; local archive verification and GitHub binary archival remain pending. Use the original source-linked masters for future derivative work. Do not claim publication styling or Windows rendering qualification is complete.
+
+**Entry 093:** Gate 6D closed; all 13 comparison outputs and manifest byte-verified in Windows archive. See [DWSI-ERL-001](../dissertation_writing/DWSI-ERL-001_frontier_orbitals.md) for draft captions, method and results prose. Original PNGs are not yet Git-tracked. Keep separate from publication derivatives.

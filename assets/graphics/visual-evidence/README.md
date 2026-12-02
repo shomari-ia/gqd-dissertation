@@ -42,3 +42,7 @@ Entry 090: original Flat PNG confirmed byte-identical in Magnolia, Windows Downl
 
 ### VE-005 comparative figure review — 2026-12-01
 VIS-ERL-FMO-COMPARISON-001 (Entry 092) scientific visual review PASS. Original source directory: `calculations/phase1_dft/descriptors/orbitals/visualizations/VIS-ERL-FMO-COMPARISON-001` on Magnolia. Two six-panel masters: `erlotinib_fmo_face_on.png` and `erlotinib_fmo_side_oblique.png`; manifest hash e552d3a92ffd5a784813c48aee92c500cf2ab82a9949dc689616dd36949a8b95. All remote artifact hashes verified by user transcript; local Windows archive verification pending. Uploaded review derivatives not byte-identical; no binary tracked in GitHub yet. Scientific use: carrier-centered frontier orbitals, matched frame/scale, +/-0.020 au, not proof of zero drug amplitude or charge transfer. Publication refinements: enlarge panels while preserving common scale, reduce whitespace, distinguish drug/carrier, improve depth cues and label spacing. Preserve original master and version derivatives.
+
+
+### VE-005 archive closure — 2026-12-01
+Windows and Magnolia source masters and all 13 comparative outputs verified against identical manifest (Entry 093). Scientific review and archive reconciliation CLOSED. GitHub records provenance only; original binaries remain on Magnolia and Windows. Manuscript methods/results and captions: [DWSI-ERL-001](../../../docs/dissertation_writing/DWSI-ERL-001_frontier_orbitals.md). Publication styling pending.
