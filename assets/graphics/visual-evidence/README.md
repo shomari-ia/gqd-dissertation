@@ -46,3 +46,7 @@ VIS-ERL-FMO-COMPARISON-001 (Entry 092) scientific visual review PASS. Original s
 
 ### VE-005 archive closure — 2026-12-01
 Windows and Magnolia source masters and all 13 comparative outputs verified against identical manifest (Entry 093). Scientific review and archive reconciliation CLOSED. GitHub records provenance only; original binaries remain on Magnolia and Windows. Manuscript methods/results and captions: [DWSI-ERL-001](../../../docs/dissertation_writing/DWSI-ERL-001_frontier_orbitals.md). Publication styling pending.
+
+
+### VE-006 NCI visualization pilot release
+Entry 095: Flat verified sources; RDG 0.50, physical signed-density color range +/-0.025 au, FMO reference frame. VIS-ERL-FLAT-NCI-PILOT-001 pending execution and review; not an accepted image. See docs/nci_visualization_source_audit.md.

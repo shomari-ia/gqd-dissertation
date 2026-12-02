@@ -357,3 +357,7 @@ PASS: job 380313, all 13 remote output hashes, 12 signed meshes, proper carrier 
 
 ### Gate 6D closure — 2026-12-01
 PASS/CLOSED: remote and Windows manifest plus all 13 comparative artifacts verified, scientific visual review passed (Entries 092–093). Binary Git archival and publication styling separate. DWSI-ERL-001 manuscript draft recorded. Next: audit retained NCI/RDG source files for visualization before releasing renderer. Do not use Gate 4 grid-normalized fractions as spatial extent ratios or extrema as quantitative interaction strength; earlier such wording is superseded pending corrected integrated synthesis. No new quantum runs.
+
+
+### NCI visualization pilot release — 2026-12-02
+Entry 095: Flat sources hash-verified against Entry 079; original VMD settings and 100x density scaling reconciled with Critic2 manual. See docs/nci_visualization_source_audit.md. Flat pilot released; Slipped/Edge and scientific review held. No quantum reruns.
