@@ -349,3 +349,7 @@ Flat rendering job 375880 completed 0:0 and all four signed meshes passed extrac
 
 ### Gate 6D comparative release — 2026-11-30
 Local original PNG hash reconciliation PASS (Entry 090). RELEASE VIS-ERL-FMO-COMPARISON-001 via scripts/render_erlotinib_fmo_comparison.py and scripts/run_erlotinib_fmo_comparison_magnolia.slurm. Verify all pilot output and cube hashes, reuse Flat meshes/frame, extract Slipped/Edge at +/-0.020 au, align matching 54 basal carbons by rigid proper rotation to Flat, review limit 0.5 A RMSD, use shared bounds and camera. HOLD final scientific visual acceptance and integrated descriptor closure until execution evidence and PNG review. No quantum reruns.
+
+
+### Gate 6D execution and scientific review — 2026-12-01
+PASS: job 380313, all 13 remote output hashes, 12 signed meshes, proper carrier registration (RMSD <0.062 A), common scale and scientific visual review of both uploaded derivatives. See Entry 092. Windows archive verification and final administrative closure remain pending; do not interpret the uploaded PNG hash difference as local corruption. No further orbital calculations or comparative rerender required for scientific review. Publication styling is a separate derivative task.

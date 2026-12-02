@@ -13,3 +13,6 @@ The canonical visual index is [assets/graphics/visual-evidence/README.md](../../
 **2026-11-30 update:** Flat actual orbital pilot execution and preliminary visual review passed (Entries 089–090). Original PNG is byte-verified in the local scientific archive and Magnolia; GitHub holds the reference and provenance, not the PNG binary. Three-pose matched comparative rendering released, pending execution and visual review. Use actual source-derived surfaces, not artwork, for scientific panels.
 
 **2026-12-01 execution strategy:** [Dual-path execution strategy](../dual_path_execution_strategy.md) separates authoritative Magnolia scientific work from a proposed lightweight local visualization path. Local environment qualification is pending; source hashes, scientific geometry, visual QC and immutable masters remain mandatory. Current job 380313 stays on Magnolia unchanged.
+
+
+**2026-12-01 comparative review:** Entry 092 records execution, remote artifact verification and scientific visual review PASS for both actual three-pose orbital panels. VE-005 is scientifically reviewed; local archive verification and GitHub binary archival remain pending. Use the original source-linked masters for future derivative work. Do not claim publication styling or Windows rendering qualification is complete.

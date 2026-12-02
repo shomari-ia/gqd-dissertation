@@ -38,3 +38,7 @@ Entry 089 records Flat pilot VIS-ERL-FLAT-FMO-PILOT-001 (job 375880). Original P
 ### VE-005 archive reconciliation and comparative release
 
 Entry 090: original Flat PNG confirmed byte-identical in Magnolia, Windows Downloads and local C:\GQD scientific archive (SHA256 a54bc1169433ae4365c4b61b977baf880beacd6bc1701497bc1de41337f49f6f). Review derivative remains separate. Original binary not yet tracked on GitHub. Comparative analysis VIS-ERL-FMO-COMPARISON-001 released: two six-panel PNGs with shared carrier registration and absolute isovalues; execution and final visual review pending.
+
+
+### VE-005 comparative figure review — 2026-12-01
+VIS-ERL-FMO-COMPARISON-001 (Entry 092) scientific visual review PASS. Original source directory: `calculations/phase1_dft/descriptors/orbitals/visualizations/VIS-ERL-FMO-COMPARISON-001` on Magnolia. Two six-panel masters: `erlotinib_fmo_face_on.png` and `erlotinib_fmo_side_oblique.png`; manifest hash e552d3a92ffd5a784813c48aee92c500cf2ab82a9949dc689616dd36949a8b95. All remote artifact hashes verified by user transcript; local Windows archive verification pending. Uploaded review derivatives not byte-identical; no binary tracked in GitHub yet. Scientific use: carrier-centered frontier orbitals, matched frame/scale, +/-0.020 au, not proof of zero drug amplitude or charge transfer. Publication refinements: enlarge panels while preserving common scale, reduce whitespace, distinguish drug/carrier, improve depth cues and label spacing. Preserve original master and version derivatives.
