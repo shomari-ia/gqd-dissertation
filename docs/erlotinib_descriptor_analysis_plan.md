@@ -370,3 +370,7 @@ PASS/CLOSED: VIS-ERL-FLAT-NCI-PILOT-001 (job 386513), independent numerical QC, 
 
 ### NCI comparative visualization release — 2026-12-04
 Entry 097: all 15 source hashes reconciled. RELEASE VIS-ERL-NCI-COMPARISON-001 with verified Flat mesh reuse, same-geometry FMO controls, matched RDG 0.50 and signed-density range +/-0.025 au, shared proper carrier frame and cameras; full-range and near-zero RDG scatter plots from original .dat data. Synthetic test and real-data execution pending. No new quantum calculations. HOLD comparative acceptance and integrated descriptor closure until scientific review and archive checks.
+
+
+### NCI comparative execution hold — 2026-12-04
+Entry 098: job 386577 failed at Edge RDG boundary guard after Flat and Slipped extraction; no comparative artifacts written. Accepted original NCI and Flat pilot unaffected. Slipped 8/40674 sentinel-adjacent faces require review. HOLD comparative release/retry pending boundary-component, density and geometry diagnostics from immutable grids; no silent guard bypass. QTAIM CP 275 coordinates located in original output; source hashes and coordinate registration pending. No new quantum runs.

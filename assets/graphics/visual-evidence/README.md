@@ -59,3 +59,7 @@ Entry 096: VIS-ERL-FLAT-NCI-PILOT-001 (job 386513) scientific visual review and 
 
 ### VE-006 comparative NCI release — 2026-12-04
 Entry 097: all source hashes reconciled. VIS-ERL-NCI-COMPARISON-001 released for validation/execution, with two three-pose molecular views and two comparative RDG scatter plots; Flat mesh reused, new Slipped/Edge meshes from existing fields, shared geometry frame/scale and signed-density color scale. Pending actual outputs, QC and visual review; no final figures accepted yet.
+
+
+### VE-006 comparative execution hold — 2026-12-04
+Entry 098: job 386577 stopped at Edge RDG boundary validation, before writing comparative outputs. Flat pilot remains accepted; no comparative figure promoted. Investigate boundary components and masking before corrected release. Targeted QTAIM original CP 275 coordinates located, but source hash and coordinate mapping must be verified before a molecular BCP figure; no sampled gradient path established by current inventory.
