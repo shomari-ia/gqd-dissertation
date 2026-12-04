@@ -39,3 +39,7 @@ Flat pilot executed and accepted; all four originals hash-verified on Magnolia, 
 
 ## Entry 097 update — 2026-12-04
 All ten Slipped/Edge original producer checksums match the audit table and freshly recomputed files (user terminal three-way verification, 10/10). Original job IDs 355543/355544, node060, commit d26bc7dec8b21df23a1c54d2b957381c1700f05c, return code 0. Flat previously reconciled, total 15/15. RELEASE comparative renderer using original sources, Flat mesh reuse and accepted FMO geometry checks. Runtime and scientific review pending.
+
+
+## Entry 099 update — 2026-12-04
+Edge job 386577 boundary hold traced to two remote zero-signed-density/zero-RDG points, isolated as one two-point six-neighbor component. Nearest GQD/drug/target-midpoint distances 16.3365/12.9417/15.8802 A. Version 002 permits only the exact audited corner mesh exclusion, contingent on independent 26-neighbor isolation and retained-mesh boundary validation. Original sources unchanged; exclusion is recorded and only affects visualization, not .dat statistics. Synthetic and actual runtime tests pending. No grid convergence claim.

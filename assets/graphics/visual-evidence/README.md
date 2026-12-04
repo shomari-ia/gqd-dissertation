@@ -63,3 +63,7 @@ Entry 097: all source hashes reconciled. VIS-ERL-NCI-COMPARISON-001 released for
 
 ### VE-006 comparative execution hold — 2026-12-04
 Entry 098: job 386577 stopped at Edge RDG boundary validation, before writing comparative outputs. Flat pilot remains accepted; no comparative figure promoted. Investigate boundary components and masking before corrected release. Targeted QTAIM original CP 275 coordinates located, but source hash and coordinate mapping must be verified before a molecular BCP figure; no sampled gradient path established by current inventory.
+
+
+### VE-006 corrected NCI and targeted QTAIM release — 2026-12-04
+Entry 099: VIS-ERL-NCI-COMPARISON-002 uses original field and excludes only the verified remote zero-density corner mesh under strict runtime checks, records excluded geometry, preserves 001 failure and Flat pilot. Independent VIS-ERL-EDGE-QTAIM-001 uses verified Cartesian BCP275 coordinates and all-atom registration; connectors are not gradient paths. Both await execution and review; no new comparative figures accepted.

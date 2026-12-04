@@ -374,3 +374,7 @@ Entry 097: all 15 source hashes reconciled. RELEASE VIS-ERL-NCI-COMPARISON-001 w
 
 ### NCI comparative execution hold — 2026-12-04
 Entry 098: job 386577 failed at Edge RDG boundary guard after Flat and Slipped extraction; no comparative artifacts written. Accepted original NCI and Flat pilot unaffected. Slipped 8/40674 sentinel-adjacent faces require review. HOLD comparative release/retry pending boundary-component, density and geometry diagnostics from immutable grids; no silent guard bypass. QTAIM CP 275 coordinates located in original output; source hashes and coordinate registration pending. No new quantum runs.
+
+
+### NCI corner correction and independent QTAIM release — 2026-12-04
+Entry 099: Edge boundary feature consists of two remote zero-density nodes isolated under six-neighbor diagnostic. RELEASE version 002 only with exact location/value, 26-neighbor and mesh separation gates; original field unchanged, removed mesh geometry and counts recorded, no retained boundary vertices. Original failed job retained. RELEASE independent coordinate-registered Edge BCP275 figure from original verified CRO; no sampled gradient path claimed. Both runtime/visual acceptance and archive pending. No new quantum runs.
