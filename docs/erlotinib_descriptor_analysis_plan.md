@@ -386,3 +386,7 @@ NCI comparison 002 job 386679 completed, 11 outputs present, manifest/output has
 
 ### Entry 101 — independent NCI QC and QTAIM parser correction
 NCI comparison 002 independent saved-array/hash QC PASS; four-figure review and Windows archive pending. QTAIM 002 preflight failed at interrupted 125/127 labeled rows; original extended Cartesian and final nuclear CP tables retain H126/H127. Release version 003 for synthetic and actual-data preflight: require complete extended table and independent 127-nucleus label/coordinate agreement, then original BCP and registration controls. Preserve all earlier failures; no new scientific computation.
+
+
+### Entry 102 — QTAIM production PASS
+VIS-ERL-EDGE-QTAIM-003 job 386683 completed 0:0 in 2 s, node021. Complete 127-atom/nuclear consistency and accepted FMO registration passed; three outputs present with reported checksum reconciliation. Manifest SHA256 30dcafa9c1ba36b01fd2c36ef783dfb2d02512893ce44b8b729f492dfe8eebc4. Independent saved-array QC, cross-visualization coordinate check, actual PNG review and permanent archive pending. NCI comparison 002 numerical QC already passed. No reruns or new quantum calculations; descriptor closure and manuscript promotion remain pending.

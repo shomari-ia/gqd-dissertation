@@ -75,3 +75,7 @@ VIS-ERL-NCI-COMPARISON-002 job 386679 completed; four original PNGs and six NPZs
 
 ### VE-006 Entry 101 — NCI QC and QTAIM preflight recovery
 NCI comparison 002 independent array and hash QC PASS; original PNG review and permanent archive pending. QTAIM 002 preflight failed (no Slurm submission), due to interleaved command echoes/control sequences and strict contiguous row parser. Version 003 uses extended Cartesian table plus final nuclear CP crosscheck, pending synthetic and actual-data preflight. No QTAIM figure accepted yet.
+
+
+### VE-006 Entry 102 — targeted QTAIM production PASS
+VIS-ERL-EDGE-QTAIM-003 job 386683 completed; original PNG, registered NPZ and manifest on Magnolia. Manifest SHA256 30dcafa9c1ba36b01fd2c36ef783dfb2d02512893ce44b8b729f492dfe8eebc4. BCP275 actual Cartesian coordinates preserved by proper rigid transform; dashed lines denote endpoint connectivity only, not sampled paths. Independent array QC and figure review pending. NCI comparison 002 (job 386679) independent QC passed previously; both packages await permanent archive and five-figure review. No comparative publication figure acceptance yet.
