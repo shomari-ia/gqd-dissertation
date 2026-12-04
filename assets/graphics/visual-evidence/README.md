@@ -55,3 +55,7 @@ Entry 095: Flat verified sources; RDG 0.50, physical signed-density color range 
 
 ### VE-006 Flat NCI pilot closure — 2026-12-03
 Entry 096: VIS-ERL-FLAT-NCI-PILOT-001 (job 386513) scientific visual review and independent numerical QC PASS. Original PNG SHA256 b6b472f1af334361fffd44687844497d7f77a990c935073a40774fce4b97691a; manifest d6738df5e71e510422b556c194f8155f089cc763e1273d983dddc289e7711f05. Original PNG, mesh, geometry and manifest verified across Magnolia, Woods, Downloads and permanent Windows archive. Original binaries not committed; supplied WebP is review derivative. RDG 0.50, signed-density bounds +/-0.025 au, predominantly green intermolecular surface consistent with distributed weak contact. Fix overlapping colorbar label/footer, reduce whitespace, identify fragments and improve depth ordering in comparative layout without altering accepted source data. Comparative release held pending Slipped/Edge checksum reconciliation. See DWSI-009 for draft methods/results/caption.
+
+
+### VE-006 comparative NCI release — 2026-12-04
+Entry 097: all source hashes reconciled. VIS-ERL-NCI-COMPARISON-001 released for validation/execution, with two three-pose molecular views and two comparative RDG scatter plots; Flat mesh reused, new Slipped/Edge meshes from existing fields, shared geometry frame/scale and signed-density color scale. Pending actual outputs, QC and visual review; no final figures accepted yet.

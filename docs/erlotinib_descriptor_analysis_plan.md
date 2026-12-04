@@ -366,3 +366,7 @@ Entry 095: Flat sources hash-verified against Entry 079; original VMD settings a
 
 ### NCI Flat visualization pilot closure — 2026-12-03
 PASS/CLOSED: VIS-ERL-FLAT-NCI-PILOT-001 (job 386513), independent numerical QC, visual review of supplied derivative, and byte-identical original-file archive reconciliation across Magnolia, Woods and Windows (Entry 096). RDG 0.50, physical signed-density range +/-0.025 au; 18990 vertices, 37988 faces, zero sentinel-adjacent faces, proper same-geometry registration; no clipping or boundary crossing. Surface predominantly green, consistent with distributed weak intermolecular interactions; no energy decomposition or grid convergence implied. Publication layout refinements separate. Slipped/Edge original density hashes match audit snapshots; eight other source hashes still require reconciliation. HOLD comparative release until full source integrity is verified. No new quantum calculations.
+
+
+### NCI comparative visualization release — 2026-12-04
+Entry 097: all 15 source hashes reconciled. RELEASE VIS-ERL-NCI-COMPARISON-001 with verified Flat mesh reuse, same-geometry FMO controls, matched RDG 0.50 and signed-density range +/-0.025 au, shared proper carrier frame and cameras; full-range and near-zero RDG scatter plots from original .dat data. Synthetic test and real-data execution pending. No new quantum calculations. HOLD comparative acceptance and integrated descriptor closure until scientific review and archive checks.

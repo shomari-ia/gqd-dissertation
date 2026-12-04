@@ -35,3 +35,7 @@ VIS-ERL-FLAT-NCI-PILOT-001. Hash lock five Flat sources and Flat FMO frame; pars
 
 ## Entry 096 update — 2026-12-03
 Flat pilot executed and accepted; all four originals hash-verified on Magnolia, Woods and Windows. Original Slipped and Edge provenance files located in `calculations/phase1_dft/descriptors/critic2/nci/prov/`. Grep output explicitly confirms the original two -dens.cube checksums equal the audit snapshots in the table above. This is partial reconciliation (2/10); verify the other eight original entries and recompute all ten current source hashes before comparative rendering release. No source replacement or rerun authorized.
+
+
+## Entry 097 update — 2026-12-04
+All ten Slipped/Edge original producer checksums match the audit table and freshly recomputed files (user terminal three-way verification, 10/10). Original job IDs 355543/355544, node060, commit d26bc7dec8b21df23a1c54d2b957381c1700f05c, return code 0. Flat previously reconciled, total 15/15. RELEASE comparative renderer using original sources, Flat mesh reuse and accepted FMO geometry checks. Runtime and scientific review pending.
