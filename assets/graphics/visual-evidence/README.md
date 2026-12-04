@@ -71,3 +71,7 @@ Entry 099: VIS-ERL-NCI-COMPARISON-002 uses original field and excludes only the 
 
 ### VE-006 Entry 100 — NCI execution PASS, QTAIM recovery pending
 VIS-ERL-NCI-COMPARISON-002 job 386679 completed; four original PNGs and six NPZs plus manifest on Magnolia; manifest SHA256 d2cee9d7ac6fc24ddb3279d57a52d0d7493ad1012b963e908b06f48ea497d581. No independent array/visual review or Windows archive yet. QTAIM 001 failed before output at atom table parser; independent 002 released for actual-data check-only preflight. No new accepted visuals beyond Flat pilot.
+
+
+### VE-006 Entry 101 — NCI QC and QTAIM preflight recovery
+NCI comparison 002 independent array and hash QC PASS; original PNG review and permanent archive pending. QTAIM 002 preflight failed (no Slurm submission), due to interleaved command echoes/control sequences and strict contiguous row parser. Version 003 uses extended Cartesian table plus final nuclear CP crosscheck, pending synthetic and actual-data preflight. No QTAIM figure accepted yet.

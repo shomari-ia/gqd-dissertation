@@ -382,3 +382,7 @@ Entry 099: Edge boundary feature consists of two remote zero-density nodes isola
 
 ### Entry 100 execution checkpoint — 2026-12-04
 NCI comparison 002 job 386679 completed, 11 outputs present, manifest/output hashes reconciled from transcript, exact remote-corner exclusion passed. Independent array QC, four-figure review and archive pending. QTAIM visualization 001 job 386680 failed at header-uniqueness parser; no scientific result invalidated. Release 002 with labeled-table audit and actual-data check-only preflight before submission; preserve original code/log. No new quantum runs.
+
+
+### Entry 101 — independent NCI QC and QTAIM parser correction
+NCI comparison 002 independent saved-array/hash QC PASS; four-figure review and Windows archive pending. QTAIM 002 preflight failed at interrupted 125/127 labeled rows; original extended Cartesian and final nuclear CP tables retain H126/H127. Release version 003 for synthetic and actual-data preflight: require complete extended table and independent 127-nucleus label/coordinate agreement, then original BCP and registration controls. Preserve all earlier failures; no new scientific computation.
