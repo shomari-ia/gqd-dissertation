@@ -67,3 +67,7 @@ Entry 098: job 386577 stopped at Edge RDG boundary validation, before writing co
 
 ### VE-006 corrected NCI and targeted QTAIM release — 2026-12-04
 Entry 099: VIS-ERL-NCI-COMPARISON-002 uses original field and excludes only the verified remote zero-density corner mesh under strict runtime checks, records excluded geometry, preserves 001 failure and Flat pilot. Independent VIS-ERL-EDGE-QTAIM-001 uses verified Cartesian BCP275 coordinates and all-atom registration; connectors are not gradient paths. Both await execution and review; no new comparative figures accepted.
+
+
+### VE-006 Entry 100 — NCI execution PASS, QTAIM recovery pending
+VIS-ERL-NCI-COMPARISON-002 job 386679 completed; four original PNGs and six NPZs plus manifest on Magnolia; manifest SHA256 d2cee9d7ac6fc24ddb3279d57a52d0d7493ad1012b963e908b06f48ea497d581. No independent array/visual review or Windows archive yet. QTAIM 001 failed before output at atom table parser; independent 002 released for actual-data check-only preflight. No new accepted visuals beyond Flat pilot.

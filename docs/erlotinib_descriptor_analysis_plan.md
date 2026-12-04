@@ -378,3 +378,7 @@ Entry 098: job 386577 failed at Edge RDG boundary guard after Flat and Slipped e
 
 ### NCI corner correction and independent QTAIM release — 2026-12-04
 Entry 099: Edge boundary feature consists of two remote zero-density nodes isolated under six-neighbor diagnostic. RELEASE version 002 only with exact location/value, 26-neighbor and mesh separation gates; original field unchanged, removed mesh geometry and counts recorded, no retained boundary vertices. Original failed job retained. RELEASE independent coordinate-registered Edge BCP275 figure from original verified CRO; no sampled gradient path claimed. Both runtime/visual acceptance and archive pending. No new quantum runs.
+
+
+### Entry 100 execution checkpoint — 2026-12-04
+NCI comparison 002 job 386679 completed, 11 outputs present, manifest/output hashes reconciled from transcript, exact remote-corner exclusion passed. Independent array QC, four-figure review and archive pending. QTAIM visualization 001 job 386680 failed at header-uniqueness parser; no scientific result invalidated. Release 002 with labeled-table audit and actual-data check-only preflight before submission; preserve original code/log. No new quantum runs.
