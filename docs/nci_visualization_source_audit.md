@@ -30,3 +30,8 @@ All three VMD scripts load dens cube as volume 0, grad cube as volume 1; RDG con
 
 ## Flat pilot release
 VIS-ERL-FLAT-NCI-PILOT-001. Hash lock five Flat sources and Flat FMO frame; parse density and RDG fields and verify exact dimensions and finite values; check all cube atom headers; same-geometry registration to Flat FMO via 54 basal carbons with maximum all-atom residual 0.01 A (operational tolerance). Use RDG 0.50, trilinear signed-density interpolation divided by 100, BGR common scale clipped at +/-0.025 au. Retain mesh, vertex signed density, sentinel adjacency, geometry and manifest. Boundary review fails if sublevel touches grid edge. Use existing gqd-viz, no VMD install, no Critic2 or Gaussian rerun. Pilot only; new code not yet runtime qualified. Slipped/Edge held pending source hash reconciliation and pilot review. The color mapping approximates original BGR, not byte-identical VMD rendering. Masked-field contour geometry is not an energy decomposition.
+
+
+
+## Entry 096 update — 2026-12-03
+Flat pilot executed and accepted; all four originals hash-verified on Magnolia, Woods and Windows. Original Slipped and Edge provenance files located in `calculations/phase1_dft/descriptors/critic2/nci/prov/`. Grep output explicitly confirms the original two -dens.cube checksums equal the audit snapshots in the table above. This is partial reconciliation (2/10); verify the other eight original entries and recompute all ten current source hashes before comparative rendering release. No source replacement or rerun authorized.

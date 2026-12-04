@@ -361,3 +361,8 @@ PASS/CLOSED: remote and Windows manifest plus all 13 comparative artifacts verif
 
 ### NCI visualization pilot release — 2026-12-02
 Entry 095: Flat sources hash-verified against Entry 079; original VMD settings and 100x density scaling reconciled with Critic2 manual. See docs/nci_visualization_source_audit.md. Flat pilot released; Slipped/Edge and scientific review held. No quantum reruns.
+
+
+
+### NCI Flat visualization pilot closure — 2026-12-03
+PASS/CLOSED: VIS-ERL-FLAT-NCI-PILOT-001 (job 386513), independent numerical QC, visual review of supplied derivative, and byte-identical original-file archive reconciliation across Magnolia, Woods and Windows (Entry 096). RDG 0.50, physical signed-density range +/-0.025 au; 18990 vertices, 37988 faces, zero sentinel-adjacent faces, proper same-geometry registration; no clipping or boundary crossing. Surface predominantly green, consistent with distributed weak intermolecular interactions; no energy decomposition or grid convergence implied. Publication layout refinements separate. Slipped/Edge original density hashes match audit snapshots; eight other source hashes still require reconciliation. HOLD comparative release until full source integrity is verified. No new quantum calculations.
