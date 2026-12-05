@@ -87,7 +87,7 @@ Local analysis environment: `environments/environment.yml`.
 
 ```
 SCIENTIFIC_STATUS.md              canonical current scientific status
-scientific_evidence_register.tsv  committee-facing scientific evidence index
+scientific_evidence_register.tsv  scientific evidence index
 supersession_register.tsv         controlled supersession/change-history index
 docs/acceptance_gates_v2.md       scientific acceptance and advancement rules
 docs/execution_plan_v2.md         gate-based three-phase execution and forecast
