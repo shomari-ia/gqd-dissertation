@@ -390,3 +390,7 @@ NCI comparison 002 independent saved-array/hash QC PASS; four-figure review and 
 
 ### Entry 102 — QTAIM production PASS
 VIS-ERL-EDGE-QTAIM-003 job 386683 completed 0:0 in 2 s, node021. Complete 127-atom/nuclear consistency and accepted FMO registration passed; three outputs present with reported checksum reconciliation. Manifest SHA256 30dcafa9c1ba36b01fd2c36ef783dfb2d02512893ce44b8b729f492dfe8eebc4. Independent saved-array QC, cross-visualization coordinate check, actual PNG review and permanent archive pending. NCI comparison 002 numerical QC already passed. No reruns or new quantum calculations; descriptor closure and manuscript promotion remain pending.
+
+
+### Entry 103 — independent QC and archive closure
+NCI comparison 002 and QTAIM 003 numerical and local archive gates CLOSED. QTAIM PNG integrity, saved arrays, BCP coordinates and distances PASS; independent shared Edge coordinate max deviation 4.493810111747989e-07 A, RMSD 2.8817877890596716e-07 A. All 14 artifacts reconciled from Magnolia through Woods and Windows; both permanent archives verified against fixed manifests. Five actual PNG scientific reviews remain pending. No rerun, no publication promotion yet; DWSI and SEP-003 consolidation pending.

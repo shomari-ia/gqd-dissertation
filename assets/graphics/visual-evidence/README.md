@@ -79,3 +79,7 @@ NCI comparison 002 independent array and hash QC PASS; original PNG review and p
 
 ### VE-006 Entry 102 — targeted QTAIM production PASS
 VIS-ERL-EDGE-QTAIM-003 job 386683 completed; original PNG, registered NPZ and manifest on Magnolia. Manifest SHA256 30dcafa9c1ba36b01fd2c36ef783dfb2d02512893ce44b8b729f492dfe8eebc4. BCP275 actual Cartesian coordinates preserved by proper rigid transform; dashed lines denote endpoint connectivity only, not sampled paths. Independent array QC and figure review pending. NCI comparison 002 (job 386679) independent QC passed previously; both packages await permanent archive and five-figure review. No comparative publication figure acceptance yet.
+
+
+### VE-006 Entry 103 — numerical and local archive gates CLOSED
+VIS-ERL-NCI-COMPARISON-002 (386679, 11 files) and VIS-ERL-EDGE-QTAIM-003 (386683, 3 files) independent numerical QC PASS, cross-registered Edge geometry max difference 4.493810111747989e-07 A. All 14 files match reported staging/download digests and verified permanent Windows archive manifests. Archive root C:\\GQD\\03_ERLOTINIB_Adsorption\\Visualizations; respective NCI_RDG and QTAIM subdirectories named by analysis ID. Actual five PNG scientific visual review pending; no publication-ready claim or binary GitHub upload. No rerender required on current evidence.
