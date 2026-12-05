@@ -394,3 +394,7 @@ VIS-ERL-EDGE-QTAIM-003 job 386683 completed 0:0 in 2 s, node021. Complete 127-at
 
 ### Entry 103 — independent QC and archive closure
 NCI comparison 002 and QTAIM 003 numerical and local archive gates CLOSED. QTAIM PNG integrity, saved arrays, BCP coordinates and distances PASS; independent shared Edge coordinate max deviation 4.493810111747989e-07 A, RMSD 2.8817877890596716e-07 A. All 14 artifacts reconciled from Magnolia through Woods and Windows; both permanent archives verified against fixed manifests. Five actual PNG scientific reviews remain pending. No rerun, no publication promotion yet; DWSI and SEP-003 consolidation pending.
+
+
+### Entry 104 — five-figure research visual acceptance
+All five reviewed WebP display derivatives of VIS-ERL-NCI-COMPARISON-002 and VIS-ERL-EDGE-QTAIM-003 pass research-use visual review, subject to near-zero RDG caption clarification. Independent numerical QC and local archive gates already closed in Entry 103. See docs/erlotinib_visual_review.md for precise dispositions, uploaded-derivative checksums, publication corrections and interpretation limits. Publication styling and caption correction must use verified original data/geometry/meshes, not alter the scientific source fields or regenerate quantum calculations. Repository DWSI-009/010/011 supplements updated. SEP-003, live manuscript bank, conformer decision and legacy construction reconciliation pending. No new quantum runs.

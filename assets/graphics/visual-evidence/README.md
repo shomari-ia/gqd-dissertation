@@ -83,3 +83,7 @@ VIS-ERL-EDGE-QTAIM-003 job 386683 completed; original PNG, registered NPZ and ma
 
 ### VE-006 Entry 103 — numerical and local archive gates CLOSED
 VIS-ERL-NCI-COMPARISON-002 (386679, 11 files) and VIS-ERL-EDGE-QTAIM-003 (386683, 3 files) independent numerical QC PASS, cross-registered Edge geometry max difference 4.493810111747989e-07 A. All 14 files match reported staging/download digests and verified permanent Windows archive manifests. Archive root C:\\GQD\\03_ERLOTINIB_Adsorption\\Visualizations; respective NCI_RDG and QTAIM subdirectories named by analysis ID. Actual five PNG scientific visual review pending; no publication-ready claim or binary GitHub upload. No rerender required on current evidence.
+
+
+### VE-006 Entry 104 — research visual acceptance CLOSED; publication styling open
+All five uploaded display derivatives reviewed: both NCI molecular views, both RDG scatter views and targeted Edge QTAIM BCP275. Research PASS (near-zero footer qualified); not final publication-ready. Original PNG archive verified in Entry 103, uploaded WebP derivatives are separately identified in docs/erlotinib_visual_review.md. Preserve original files; generate any presentation derivatives from verified sources with independent version/provenance. Title/legend collision, zoom caption, BCP annotation and whitespace corrections tracked in review. No production rerun needed for these changes.

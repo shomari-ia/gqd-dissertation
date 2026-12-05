@@ -35,3 +35,7 @@ Initial drafts DWSI-002 through DWSI-011, based on accepted repository evidence 
 - [DWSI-009 — NCI/RDG interaction analysis](DWSI-009_nci_rdg.md)
 - [DWSI-010 — Targeted QTAIM characterization](DWSI-010_qtaim.md)
 - [DWSI-011 — Integrated Erlotinib adsorption interpretation](DWSI-011_integrated_erlotinib.md)
+
+
+## Entry 104 — 2026-12-04
+Repository DWSI-009 v1.2, DWSI-010 v1.1 and DWSI-011 v1.1 supplements now reflect completed comparative NCI/QTAIM numerical QC, archive and research visual review. Earlier pending-visualization wording is superseded by the supplements. Publication derivative styling, final caption incorporation, reference/AMS control, chapter placement and live manuscript bank synchronization remain pending. No new citations introduced or new science authorized by this update.
