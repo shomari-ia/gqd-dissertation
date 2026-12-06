@@ -121,3 +121,7 @@ The earlier structural criticism applied to the historical GQD lineage and was s
 
 ## 2026-12-05 checkpoint (Entry 105; supersedes earlier pending-descriptor status)
 Erlotinib sampled minima, BSSE/M06-2X energetic validation, geometric/charge/FMO/NCI/QTAIM descriptors and research-use visualization QC/archive/visual review accepted. Interpretation bounded to three sampled configurations. Last quantum count 38. DFR linked in DWSI; SEP-003 working consolidation in docs/SEP-003_erlotinib_consolidation.md. Actual archive reconciliation, conformer decision and legacy construction reconciliation pending; Gefitinib construction/submission not released. Publication styles and remaining FMO image embeds nonblocking. No scope/order change.
+
+
+## 2026-12-06 checkpoint — Entry 107
+Gefitinib source integrity and accepted isolated monomer geometry export/inspection PASS on Magnolia; 55 atoms C22H24ClFN4O3, neutral singlet, 159 positive modes, atom order and final Gaussian coordinates identical at parsed precision. Accepted export SHA256 4f3441c1e4b989dd537afe8470c998ad9d0a1081a3e2729d80414a82de9b981a, locally untracked; exact byte retrieval and canonical commit pending. Quinazoline core indices 8,9,17,18,19,20,21,22,23,25; N8 provisional Erlotinib-N6 analogous acceptor (confirm full geometry), N9 alternative. Legacy stash preserved; no new quantum submissions. Gefitinib construction and production not yet released; SEP-003 and conformer decision pending.
