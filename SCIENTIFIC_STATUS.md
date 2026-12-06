@@ -129,3 +129,7 @@ Gefitinib source integrity and accepted isolated monomer geometry export/inspect
 
 ## Entry 108 — accepted Gefitinib XYZ canonical archive and preflight release
 Exact accepted Gefitinib geometry now Git-tracked, SHA256 4f3441c1e4b989dd537afe8470c998ad9d0a1081a3e2729d80414a82de9b981a. N8 selected as analogous quinazoline edge starting hypothesis. Configured constructor v01 released for read-only regression and geometry screening; no production release or new quantum calculations. See docs/gefitinib_construction_preflight.md. Local export backup and fast-forward, runtime preflight, candidate write/post-write gates pending.
+
+
+## Entry 109 — Gefitinib construction preflight PASS
+Actual Erlotinib regression and Gefitinib three-pose geometry-only screening passed. Candidate write and independent saved-file QC released; no candidate files or Gaussian submissions yet. Source and legacy stash intact. SEP-003 archive and bounded conformer decision pending; no change to last quantum ledger count 38.
