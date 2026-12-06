@@ -181,3 +181,7 @@ Edge optimized XYZ and Slipped diagnostic seed plus four exact terminal metadata
 
 ## Entry 121 — Slipped recovery submitted; conformer screening prepared
 Slipped-002 job 387497 submitted, pending in user snapshot, independent worktree pinned 0356588d0d8c67e412a52dfa3246b1406026305b. Flat 387325 running 16:57:52 at snapshot; original checkout preserved. Edge accepted, generated ledger/index registration pending. Bounded Erlotinib candidate-screening script prepared, actual execution and candidate acceptance pending. No conformer quantum jobs. SEP-003 final release open.
+
+
+## Entry 122 — bounded Erlotinib screening completed
+50/50 embedded and eligible; 49 distinct representatives across three tested criteria; selected 46,40,38 consistently. Manifest/hash inventory in Entry 122. Independent saved-ensemble audit and candidate visual review pending before DFT; no new conformer quantum submissions. Flat 387325 running 17:45:25 node038, Slipped-002 387497 running 00:47:32 node027 at snapshot; both checkouts preserved. Edge accepted. SEP-003 final closure and generated ledger/index reconciliation pending.
