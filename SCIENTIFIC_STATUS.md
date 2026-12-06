@@ -141,3 +141,7 @@ GEF-CONSTRUCTION-001 actual XYZ construction and independent saved-file QC PASS.
 
 ## Entry 111 — Gefitinib construction archive and visual gate closed
 GEF-CONSTRUCTION-001 all four original artifacts recovered byte-identical and canonically archived. FIG-P1-GEF-GEO-001 actual coordinate review passed and embedded in DWSI. Starting-geometry acceptance complete; Gaussian input preparation/validation and submission pending. No new quantum work, last ledger count 38. SEP-003 final evidence package and bounded conformer decision pending.
+
+
+## Entry 112 — Gefitinib inputs prepared, not submitted
+Three canonical B3LYP-D3(BJ)/6-31G(d,p) SMD-water opt/freq v01 inputs prepared from accepted GEF-CONSTRUCTION-001. Independent Magnolia input preflight and advancement disposition pending; no jobs submitted. Quantum ledger remains 38 as last recorded. SEP-003/conformer decision outstanding.

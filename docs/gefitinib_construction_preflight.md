@@ -15,3 +15,7 @@ GEF-CONSTRUCTION-001 all three saved XYZs independently passed actual-data audit
 
 ## Entry 111 — exact archive and visual review CLOSED
 All four decoded package files match Entry 110 SHA256 digests and canonical Git blob identities. FIG-P1-GEF-GEO-001 rendered from original XYZs, common carrier-centered frame and scale, both views; visual review confirms all three starting hypotheses. Display bonds are distance-inferred within fragments; dashed Edge connector identifies intended contact. DWSI embedded image/caption verified. Canonical package structures/complexes_corrected/GEF-CONSTRUCTION-001/. Starting geometry accepted; not optimized minima or energy ranking. Input preparation and production release separate. No new quantum jobs.
+
+
+## Entry 112 — Gaussian input preparation only
+Three new opt/freq v01 files under calculations/phase1_dft/b3lyp/inputs/ from exact archived starting XYZs. Common route based on accepted Erlotinib Edge-003: #p opt=(calcfc,tight,maxcycles=200) freq B3LYP/6-31G(d,p) EmpiricalDispersion=GD3BJ SCRF=(SMD,Solvent=Water) Int=UltraFine NoSymm. Neutral singlet 130 atoms, 16 cores/32 GB Gaussian, unique checkpoints; existing Magnolia wrapper provides 64 GB/48 h/local scratch. Read-only independent input auditor verifies coordinate records, exact header, SHA256 lineage, input blob identity, terminal blank and output collision controls. Actual runtime preflight and advancement decision pending. No submission yet.
