@@ -379,3 +379,7 @@ When a problem is encountered:
 7. update the journal/ledger/registers;
 8. commit and push;
 9. only then advance or report the result as accepted.
+
+
+## Controlled sequencing amendment A01 — Entry 114, 2026-12-06
+Researcher explicitly approved parallel advancement. Supersedes only Erlotinib formal package/conformer closure prerequisite for Gefitinib production: accepted sampled minima, energetic/descriptor evidence and technical Gefitinib gates release independent Gefitinib opt/freq. Track A: Gefitinib production/acceptance then normal locked drug order. Track B: SEP-003 physical archive reconciliation and bounded Erlotinib sensitivity validation (docs/erlotinib_conformer_validation_v01.md), then final evidence/committee integration. Scope, methods, gates, accepted results and primary drug order unchanged. No full SEP-003 closure, global minimum claim, automatic adsorption expansion or baseline replacement. No adoption of a new completion-date guarantee or Execution Plan v3.0.

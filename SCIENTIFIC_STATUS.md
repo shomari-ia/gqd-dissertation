@@ -149,3 +149,7 @@ Three canonical B3LYP-D3(BJ)/6-31G(d,p) SMD-water opt/freq v01 inputs prepared f
 
 ## Entry 113 — Gefitinib technical release gate complete; advancement HOLD
 Three canonical inputs independently passed on Magnolia. Construction backup and archive identity verified; legacy stash preserved. No active jobs or new submissions; 38 quantum records. Untracked prior Erlotinib evidence retained. Remaining gate is explicit scientific advancement disposition under Execution Plan v2.0, with SEP-003 formal archive/conformer decisions pending. No new production release yet.
+
+
+## Entry 114 — parallel advancement approved
+Gefitinib three opt/freq inputs RELEASED for scheduler submission; actual job IDs pending. Erlotinib bounded conformer validation protocol and SEP-003 archive consolidation proceed in parallel. No scope/gate change, final SEP-003 closure or new quantum ledger rows (38). Execution Plan v2.0 amendment A01 controls sequencing.
