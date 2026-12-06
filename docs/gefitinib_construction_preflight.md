@@ -27,3 +27,7 @@ All three inputs passed; input SHA256 Flat b34a70faf6de2dc6a7ecbd18a87d70ad2d466
 
 ## Entry 114 — production submission authorized
 Researcher approved sequencing amendment A01. Three audited inputs released via scripts/submit_gefitinib_optfreq_v01.sh and unchanged Magnolia wrapper. One-time receipt and per-job IDs required; stop on partial submission, reconcile rather than retry. Actual job IDs pending. No accepted result or gate changed.
+
+
+## Entry 115 — scheduler submission acknowledged
+All three inputs revalidated and submitted from 6f831589f9e13f458d2c1e23fc8ecc506fc26ed5. Flat job 387325, Slipped 387326, Edge 387327; all PD at captured queue snapshot. Receipt /ddnlus/r2751/gqd-submission-receipts/GEF-OPT-FREQ-001. Submission gate CLOSED, execution/optimization/frequency/independent scientific and archive gates open. Keep running checkout unchanged; no duplicate submission. No new accepted minima yet.

@@ -153,3 +153,7 @@ Three canonical inputs independently passed on Magnolia. Construction backup and
 
 ## Entry 114 — parallel advancement approved
 Gefitinib three opt/freq inputs RELEASED for scheduler submission; actual job IDs pending. Erlotinib bounded conformer validation protocol and SEP-003 archive consolidation proceed in parallel. No scope/gate change, final SEP-003 closure or new quantum ledger rows (38). Execution Plan v2.0 amendment A01 controls sequencing.
+
+
+## Entry 115 — Gefitinib production submitted
+Three opt/freq jobs acknowledged by Slurm: Flat 387325, Slipped 387326, Edge 387327, defq. All pending in supplied submission transcript; completion and scientific acceptance unknown. Receipt /ddnlus/r2751/gqd-submission-receipts/GEF-OPT-FREQ-001. Production checkout pinned to 6f831589f9e13f458d2c1e23fc8ecc506fc26ed5 while active. Do not resubmit or synchronize during active production. Last completed quantum ledger count 38. Parallel SEP-003 archive and bounded conformer validation continue; physical archive audit and conformer implementation pending.
