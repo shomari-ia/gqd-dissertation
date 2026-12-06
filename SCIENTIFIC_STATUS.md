@@ -133,3 +133,7 @@ Exact accepted Gefitinib geometry now Git-tracked, SHA256 4f3441c1e4b989dd537afe
 
 ## Entry 109 — Gefitinib construction preflight PASS
 Actual Erlotinib regression and Gefitinib three-pose geometry-only screening passed. Candidate write and independent saved-file QC released; no candidate files or Gaussian submissions yet. Source and legacy stash intact. SEP-003 archive and bounded conformer decision pending; no change to last quantum ledger count 38.
+
+
+## Entry 110 — Gefitinib three starting structures numerically accepted
+GEF-CONSTRUCTION-001 actual XYZ construction and independent saved-file QC PASS. All four file digests recorded. Canonical archive and scientific visual review pending; Gaussian input/submission not released. No new quantum calculations; last ledger count 38. SEP-003 final archive and bounded conformer decision remain open.
