@@ -19,3 +19,7 @@ All four decoded package files match Entry 110 SHA256 digests and canonical Git 
 
 ## Entry 112 — Gaussian input preparation only
 Three new opt/freq v01 files under calculations/phase1_dft/b3lyp/inputs/ from exact archived starting XYZs. Common route based on accepted Erlotinib Edge-003: #p opt=(calcfc,tight,maxcycles=200) freq B3LYP/6-31G(d,p) EmpiricalDispersion=GD3BJ SCRF=(SMD,Solvent=Water) Int=UltraFine NoSymm. Neutral singlet 130 atoms, 16 cores/32 GB Gaussian, unique checkpoints; existing Magnolia wrapper provides 64 GB/48 h/local scratch. Read-only independent input auditor verifies coordinate records, exact header, SHA256 lineage, input blob identity, terminal blank and output collision controls. Actual runtime preflight and advancement decision pending. No submission yet.
+
+
+## Entry 113 — independent actual Magnolia input QC PASS
+All three inputs passed; input SHA256 Flat b34a70faf6de2dc6a7ecbd18a87d70ad2d466865ac4fe9bf95dc4d0269816e45, Slipped 1bbe4480499e8b6b93f0b33cddec58c744c718c094d03c2ba7d93dd99831b2c8, Edge 68ff44c72b29a5baa95edce79a32c5d39c75546d5b63a122ae06fe0ef14ef25d. Four source files locally reconciled; backup /ddnlus/r2751/gqd-gef-construction-cSwZaL; stash retained. No active jobs or tracked changes observed; untracked Erlotinib evidence preserved. Technical preflight closed; submission HOLD remains for explicit scientific advancement disposition. Do not change inputs or misreport runtime Git dirty flag.
