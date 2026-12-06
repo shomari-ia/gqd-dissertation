@@ -125,3 +125,7 @@ Erlotinib sampled minima, BSSE/M06-2X energetic validation, geometric/charge/FMO
 
 ## 2026-12-06 checkpoint — Entry 107
 Gefitinib source integrity and accepted isolated monomer geometry export/inspection PASS on Magnolia; 55 atoms C22H24ClFN4O3, neutral singlet, 159 positive modes, atom order and final Gaussian coordinates identical at parsed precision. Accepted export SHA256 4f3441c1e4b989dd537afe8470c998ad9d0a1081a3e2729d80414a82de9b981a, locally untracked; exact byte retrieval and canonical commit pending. Quinazoline core indices 8,9,17,18,19,20,21,22,23,25; N8 provisional Erlotinib-N6 analogous acceptor (confirm full geometry), N9 alternative. Legacy stash preserved; no new quantum submissions. Gefitinib construction and production not yet released; SEP-003 and conformer decision pending.
+
+
+## Entry 108 — accepted Gefitinib XYZ canonical archive and preflight release
+Exact accepted Gefitinib geometry now Git-tracked, SHA256 4f3441c1e4b989dd537afe8470c998ad9d0a1081a3e2729d80414a82de9b981a. N8 selected as analogous quinazoline edge starting hypothesis. Configured constructor v01 released for read-only regression and geometry screening; no production release or new quantum calculations. See docs/gefitinib_construction_preflight.md. Local export backup and fast-forward, runtime preflight, candidate write/post-write gates pending.
