@@ -47,3 +47,7 @@ Index-only reconciliation: 13 accepted core quantum run IDs (B3LYP carrier/drug,
 
 ## Entry 114 — approved parallel sequencing
 Researcher adopted Entry 113 proposed parallel advancement. Gefitinib production released independently while physical archive reconciliation and bounded conformer validation remain open. Protocol docs/erlotinib_conformer_validation_v01.md; no new conformer inputs/jobs yet. Retain accepted sampled-pose conclusions; SEP-003 not formally closed.
+
+
+## Entry 116 — physical core quantum archive gate CLOSED
+User-executed Magnolia size/SHA256 audit: all 34 indexed artifacts for 13 accepted core runs match archive_manifest.tsv, 4166403508 bytes; 14 logs, 14 binary checkpoints and six formatted checkpoints. 34 passed, zero failed. No regeneration or retransmission required for this gate. This does not establish new Drive mirror verification or complete SEP-003 package closure. Remaining bounded conformer validation, Drive evidence population and final integrated report/release remain open under amendment A01.

@@ -157,3 +157,7 @@ Gefitinib three opt/freq inputs RELEASED for scheduler submission; actual job ID
 
 ## Entry 115 — Gefitinib production submitted
 Three opt/freq jobs acknowledged by Slurm: Flat 387325, Slipped 387326, Edge 387327, defq. All pending in supplied submission transcript; completion and scientific acceptance unknown. Receipt /ddnlus/r2751/gqd-submission-receipts/GEF-OPT-FREQ-001. Production checkout pinned to 6f831589f9e13f458d2c1e23fc8ecc506fc26ed5 while active. Do not resubmit or synchronize during active production. Last completed quantum ledger count 38. Parallel SEP-003 archive and bounded conformer validation continue; physical archive audit and conformer implementation pending.
+
+
+## Entry 116 — physical core quantum archive verified
+SEP-003 physical core archive PASS (34/34, 13 accepted runs, 4166403508 bytes). Descriptor/visual acceptance unchanged; Drive consolidation and bounded conformer validation remain open. Repository source atom order and indexed graph reconcile; local RDKit preflight next. Gefitinib jobs 387325–387327 last observed pending, no fresh status. Keep production checkout pinned; no new completed quantum records (38).
