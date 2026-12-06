@@ -173,3 +173,7 @@ Flat 387325 still RUNNING at captured accounting (15:48:29). Slipped 387326 nume
 
 ## Entry 119 — Edge scientific minimum; Slipped diagnostic retained
 Edge 387327 final topology and identity/frequency checks PASS; ACCEPTED_ADSORPTION_MINIMUM, H75-N83 1.596302058 A, plane angle 88.203059224 deg. HOLD downstream until canonical XYZ/metadata/ledger archive registration. Slipped 387326 retained numerical diagnostic; last three frames intact, raw SCF-coordinate association/recovery input pending. Flat running at 15:57:45 snapshot. Exact terminal byte inventory recorded; no Edge repeat or retry/sync. Generated ledger still 38 rows. Parallel Erlotinib validation remains open.
+
+
+## Entry 120 — Gefitinib exact terminal artifacts archived; recovery input prepared
+Edge optimized XYZ and Slipped diagnostic seed plus four exact terminal metadata files archived. Slipped frame 28 raw SCF association PASS (orientation 46826, SCF 47169; 0 A pair-distance discrepancy; later 48284 excluded). Slipped-002 prepared with fresh CalcFC and MaxStep=10, unchanged SMD/electronic model; actual deployment/preflight/submission pending. Flat 387325 running 16:45:56 in supplied snapshot. Preserve active production checkout; separate worktree for recovery. Edge accepted, downstream hold until canonical generated ledger/index reconciliation. Last generated ledger 38; SEP-003/conformer validation open.
