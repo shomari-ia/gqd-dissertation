@@ -35,3 +35,7 @@ All three inputs revalidated and submitted from 6f831589f9e13f458d2c1e23fc8ecc50
 
 ## Entry 117 — initial terminal accounting
 Flat 387325 RUNNING 15:27:16 node038; Slipped 387326 FAILED 08:44:41 exit 1:0 node038; Edge 387327 COMPLETED 15:01:08 exit 0:0 node033. Slipped cause unclassified, Edge scientific acceptance pending. Read-only diagnostic only; no duplicate or retry submission, no production checkout changes while Flat active. No adsorption minimum accepted from scheduler state alone.
+
+
+## Entry 118 — terminal numerical diagnostic
+Slipped-001 failed in PCM matrix inversion (Inv3 failed in PCMMkU, L502); incomplete optimization, intermediate SCF only, no frequencies. Root cause not established; preserve original log/checkpoint/provenance/summary, no retry until history and geometry reviewed. Edge-001 normal termination, optimization completed, independent identity/frequency PASS (384 finite positive modes, minimum 4.8001 cm^-1, no imaginary/zero). SCF -4115.50918632 Ha, ZPE .992940 Ha, Gibbs -4114.617304 Ha; H75-N83 1.596302058 A. Final topology and archive/ledger acceptance pending. All terminal artifact digests and resource/provenance facts in Entry 118. Flat still running at snapshot; do not synchronize production checkout.

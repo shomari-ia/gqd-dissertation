@@ -165,3 +165,7 @@ SEP-003 physical core archive PASS (34/34, 13 accepted runs, 4166403508 bytes). 
 
 ## Entry 117 — first Gefitinib terminal accounting and Erlotinib conformer source QC
 User scheduler snapshot: Flat 387325 RUNNING 15:27:16 node038; Slipped 387326 FAILED 08:44:41 exit 1:0 node038 (cause unclassified); Edge 387327 COMPLETED 15:01:08 exit 0:0 node033 (scientific QC pending). No retry or acceptance released. RDKit 2026.09.2 source QC PASS for neutral Erlotinib, MMFF parameters and ETKDGv3 available; conformer generation/validation pending. Keep production checkout pinned while Flat active; last completed quantum ledger count 38. SEP-003 final closure pending.
+
+
+## Entry 118 — Gefitinib terminal diagnostics
+Flat 387325 still RUNNING at captured accounting (15:48:29). Slipped 387326 numerical PCM matrix inversion failure (Inv3 failed in PCMMkU, L502, incomplete optimization); root trigger unresolved; no retry. Edge 387327 Gaussian/QC PASS, independent identity and 384 positive frequencies PASS, SCF -4115.50918632 Ha, Gibbs -4114.617304 Ha, H75-N83 1.596302058 A. Final topology and archive/ledger acceptance pending. Artifact digests recorded in Entry 118. Keep active checkout pinned. No new accepted minima or completed ledger rows yet. Conformer validation and SEP-003 closure remain open.
