@@ -72,6 +72,12 @@ emit() {
                         run_id="PM6-ERLOTINIB-${run_number}" ;;
                     erlotinib_b3lyp_optfreq_v01)
                         run_id="B3LYP-ERLOTINIB-${run_number}" ;;
+                    cooh_gqd_c1_gefitinib_flat_b3lyp_optfreq_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-001" ;;
+                    cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-001" ;;
+                    cooh_gqd_c1_gefitinib_edge_b3lyp_optfreq_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-001" ;;
                     gefitinib_pm6_opt_v01)
                         run_id="PM6-GEFITINIB-${run_number}" ;;
                     gefitinib_b3lyp_optfreq_v01)

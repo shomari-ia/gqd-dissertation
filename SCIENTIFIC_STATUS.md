@@ -169,3 +169,7 @@ User scheduler snapshot: Flat 387325 RUNNING 15:27:16 node038; Slipped 387326 FA
 
 ## Entry 118 — Gefitinib terminal diagnostics
 Flat 387325 still RUNNING at captured accounting (15:48:29). Slipped 387326 numerical PCM matrix inversion failure (Inv3 failed in PCMMkU, L502, incomplete optimization); root trigger unresolved; no retry. Edge 387327 Gaussian/QC PASS, independent identity and 384 positive frequencies PASS, SCF -4115.50918632 Ha, Gibbs -4114.617304 Ha, H75-N83 1.596302058 A. Final topology and archive/ledger acceptance pending. Artifact digests recorded in Entry 118. Keep active checkout pinned. No new accepted minima or completed ledger rows yet. Conformer validation and SEP-003 closure remain open.
+
+
+## Entry 119 — Edge scientific minimum; Slipped diagnostic retained
+Edge 387327 final topology and identity/frequency checks PASS; ACCEPTED_ADSORPTION_MINIMUM, H75-N83 1.596302058 A, plane angle 88.203059224 deg. HOLD downstream until canonical XYZ/metadata/ledger archive registration. Slipped 387326 retained numerical diagnostic; last three frames intact, raw SCF-coordinate association/recovery input pending. Flat running at 15:57:45 snapshot. Exact terminal byte inventory recorded; no Edge repeat or retry/sync. Generated ledger still 38 rows. Parallel Erlotinib validation remains open.
