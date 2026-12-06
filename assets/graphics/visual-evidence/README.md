@@ -87,3 +87,7 @@ VIS-ERL-NCI-COMPARISON-002 (386679, 11 files) and VIS-ERL-EDGE-QTAIM-003 (386683
 
 ### VE-006 Entry 104 — research visual acceptance CLOSED; publication styling open
 All five uploaded display derivatives reviewed: both NCI molecular views, both RDG scatter views and targeted Edge QTAIM BCP275. Research PASS (near-zero footer qualified); not final publication-ready. Original PNG archive verified in Entry 103, uploaded WebP derivatives are separately identified in docs/erlotinib_visual_review.md. Preserve original files; generate any presentation derivatives from verified sources with independent version/provenance. Title/legend collision, zoom caption, BCP annotation and whitespace corrections tracked in review. No production rerun needed for these changes.
+
+
+### Entry 105 — permanent figure identifiers
+[DFR](../../../docs/dissertation_figure_registry.md) maps eight IDs, source PNG hashes, jobs and DWSI associations. [Live DWSI registry](https://docs.google.com/document/d/1XsEIYFHZVvdx-ytNYytSHleddw7sXqe0s6SPtde385s/edit#heading=h.2fo5nacccudm) contains six review images and two FMO pending-image locators. Original files immutable; version publication derivatives separately. Figure layout and noncritical backfill do not block research production.

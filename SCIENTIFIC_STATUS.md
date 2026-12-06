@@ -117,3 +117,7 @@ Maple is closed to new Gaussian production work. Historical Maple results remain
 The earlier structural criticism applied to the historical GQD lineage and was scientifically valid. That lineage is no longer used as the current carrier model. The underlying structure was rebuilt deterministically, the corrected alternatives were independently validated and recomputed, and Class-1/C1 was selected as the authoritative production baseline.
 
 **Working completion objective:** major computational work targeted for December 2026–January 2027, subject to convergence behavior and the remaining adsorption, pH-response, docking, and molecular-dynamics workloads.
+
+
+## 2026-12-05 checkpoint (Entry 105; supersedes earlier pending-descriptor status)
+Erlotinib sampled minima, BSSE/M06-2X energetic validation, geometric/charge/FMO/NCI/QTAIM descriptors and research-use visualization QC/archive/visual review accepted. Interpretation bounded to three sampled configurations. Last quantum count 38. DFR linked in DWSI; SEP-003 working consolidation in docs/SEP-003_erlotinib_consolidation.md. Actual archive reconciliation, conformer decision and legacy construction reconciliation pending; Gefitinib construction/submission not released. Publication styles and remaining FMO image embeds nonblocking. No scope/order change.

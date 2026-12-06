@@ -39,3 +39,7 @@ Initial drafts DWSI-002 through DWSI-011, based on accepted repository evidence 
 
 ## Entry 104 — 2026-12-04
 Repository DWSI-009 v1.2, DWSI-010 v1.1 and DWSI-011 v1.1 supplements now reflect completed comparative NCI/QTAIM numerical QC, archive and research visual review. Earlier pending-visualization wording is superseded by the supplements. Publication derivative styling, final caption incorporation, reference/AMS control, chapter placement and live manuscript bank synchronization remain pending. No new citations introduced or new science authorized by this update.
+
+
+## DFR v1.0 — Entry 105
+[Permanent figure registry](../dissertation_figure_registry.md) and [illustrated DWSI](https://docs.google.com/document/d/1XsEIYFHZVvdx-ytNYytSHleddw7sXqe0s6SPtde385s/edit#heading=h.2fo5nacccudm). At each scientific milestone register stable ID, image/caption/descriptors/limits, source filename/hash and analysis/job, revision/status and placement/final number. FMO comparative captions FIG-P1-ERL-FMO-001/002; DWSI-009 uses FIG-P1-ERL-NCI-001/002/003 and FIG-P1-ERL-RDG-001/002; DWSI-010 FIG-P1-ERL-QTAIM-001; DWSI-011 references comparisons. Preserve original filenames and separate publication derivatives. Six review images embedded; two FMO images pending embedding. Earlier figure inventory not exhaustive. Working SEP-003 draft at ../SEP-003_erlotinib_consolidation.md.
