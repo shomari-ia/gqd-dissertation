@@ -177,3 +177,7 @@ Edge 387327 final topology and identity/frequency checks PASS; ACCEPTED_ADSORPTI
 
 ## Entry 120 — Gefitinib exact terminal artifacts archived; recovery input prepared
 Edge optimized XYZ and Slipped diagnostic seed plus four exact terminal metadata files archived. Slipped frame 28 raw SCF association PASS (orientation 46826, SCF 47169; 0 A pair-distance discrepancy; later 48284 excluded). Slipped-002 prepared with fresh CalcFC and MaxStep=10, unchanged SMD/electronic model; actual deployment/preflight/submission pending. Flat 387325 running 16:45:56 in supplied snapshot. Preserve active production checkout; separate worktree for recovery. Edge accepted, downstream hold until canonical generated ledger/index reconciliation. Last generated ledger 38; SEP-003/conformer validation open.
+
+
+## Entry 121 — Slipped recovery submitted; conformer screening prepared
+Slipped-002 job 387497 submitted, pending in user snapshot, independent worktree pinned 0356588d0d8c67e412a52dfa3246b1406026305b. Flat 387325 running 16:57:52 at snapshot; original checkout preserved. Edge accepted, generated ledger/index registration pending. Bounded Erlotinib candidate-screening script prepared, actual execution and candidate acceptance pending. No conformer quantum jobs. SEP-003 final release open.
