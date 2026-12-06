@@ -33,3 +33,7 @@ scientific_evidence_register.tsv SE-ERL-001–012; run_log.tsv and archive_manif
 3. Read-only legacy stash audit, reconcile construction implementation against accepted B3LYP monomer export/rigid pose/QC rules; preserve original work, no blind apply/pop/drop.
 4. Release Gefitinib starting structures from accepted C1 and B3LYP-GEFITINIB-001 only after required construction and advancement gates; distinguish construction from Gaussian submission.
 5. Finalize SEP-003 manifest and decision record; communicate to Dissertation Progress. Publication styling and missing FMO embeds nonblocking. No new quantum work or scope change authorized here.
+
+
+## Entry 106 — legacy construction disposition (2026-12-05)
+Legacy stash preserved intact. Manifest source SHA256 traced to Entry 040 superseded B3LYP-COOH-GQD-001 export. Flat/Slipped fail historical heavy clash checks; Edge historical PASS does not release superseded carrier lineage. All three legacy inputs/XYZs barred from production; retain stash, do not apply/pop/drop. Corrected constructor is authoritative regression reference; generalized drug-configurable implementation and independent Gefitinib construction QC pending. Legacy lineage decision closed, not a declaration of completed new constructor or SEP-003 package closure.
