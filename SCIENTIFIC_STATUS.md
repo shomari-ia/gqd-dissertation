@@ -137,3 +137,7 @@ Actual Erlotinib regression and Gefitinib three-pose geometry-only screening pas
 
 ## Entry 110 — Gefitinib three starting structures numerically accepted
 GEF-CONSTRUCTION-001 actual XYZ construction and independent saved-file QC PASS. All four file digests recorded. Canonical archive and scientific visual review pending; Gaussian input/submission not released. No new quantum calculations; last ledger count 38. SEP-003 final archive and bounded conformer decision remain open.
+
+
+## Entry 111 — Gefitinib construction archive and visual gate closed
+GEF-CONSTRUCTION-001 all four original artifacts recovered byte-identical and canonically archived. FIG-P1-GEF-GEO-001 actual coordinate review passed and embedded in DWSI. Starting-geometry acceptance complete; Gaussian input preparation/validation and submission pending. No new quantum work, last ledger count 38. SEP-003 final evidence package and bounded conformer decision pending.
