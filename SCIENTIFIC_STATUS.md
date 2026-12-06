@@ -161,3 +161,7 @@ Three opt/freq jobs acknowledged by Slurm: Flat 387325, Slipped 387326, Edge 387
 
 ## Entry 116 — physical core quantum archive verified
 SEP-003 physical core archive PASS (34/34, 13 accepted runs, 4166403508 bytes). Descriptor/visual acceptance unchanged; Drive consolidation and bounded conformer validation remain open. Repository source atom order and indexed graph reconcile; local RDKit preflight next. Gefitinib jobs 387325–387327 last observed pending, no fresh status. Keep production checkout pinned; no new completed quantum records (38).
+
+
+## Entry 117 — first Gefitinib terminal accounting and Erlotinib conformer source QC
+User scheduler snapshot: Flat 387325 RUNNING 15:27:16 node038; Slipped 387326 FAILED 08:44:41 exit 1:0 node038 (cause unclassified); Edge 387327 COMPLETED 15:01:08 exit 0:0 node033 (scientific QC pending). No retry or acceptance released. RDKit 2026.09.2 source QC PASS for neutral Erlotinib, MMFF parameters and ETKDGv3 available; conformer generation/validation pending. Keep production checkout pinned while Flat active; last completed quantum ledger count 38. SEP-003 final closure pending.

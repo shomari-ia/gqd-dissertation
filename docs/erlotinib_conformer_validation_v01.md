@@ -16,3 +16,7 @@ Researcher-approved workstream, 2026-12-06 (Entry 114). Supplements, not superse
 
 ## Entry 116 — source mapping preflight
 Canonical raw SDF and prepared MOL each have 52 atoms/54 bonds, identical indexed elements and bond-order records. Accepted XYZ element order matches both; radius-based adjacency yields exactly the same 54 edges (no missing/extra edges; expected bond lengths 1.0105668–1.5299815 A). Identity mapping supported; bond orders must come from sanitized chemical files, not XYZ distances. Preserve symmetry-equivalent atom labeling by canonical order. Source blobs raw a46925eb85ef3dd161a8be18b91ba82aaa6e742c, prepared b78e0d9a779d26c6e6f5f784fa71f93fbacce0c3, reference 7a376d9c51cfd8457abdd938e24eaeefc3d57a2f. Actual local RDKit chemical identity, MMFF94 availability and mapping preflight remain pending; no candidate generation or quantum release.
+
+
+## Entry 117 — local RDKit source gate PASS
+RDKit 2026.09.2, 52 atoms/54 bonds, C22H23N3O4, neutral, canonical SMILES C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1, default rotatable bond count 10. Indexed element and sanitized bond-order checks, raw nonradical check, MMFF parameter availability and ETKDGv3 availability passed on Magnolia. Source/environment gate closed. Reference coordinate transfer and bounded candidate-generation implementation, deduplication and independent candidate review remain pending; no conformer production release yet.

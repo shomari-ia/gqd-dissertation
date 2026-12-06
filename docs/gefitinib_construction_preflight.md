@@ -31,3 +31,7 @@ Researcher approved sequencing amendment A01. Three audited inputs released via 
 
 ## Entry 115 — scheduler submission acknowledged
 All three inputs revalidated and submitted from 6f831589f9e13f458d2c1e23fc8ecc506fc26ed5. Flat job 387325, Slipped 387326, Edge 387327; all PD at captured queue snapshot. Receipt /ddnlus/r2751/gqd-submission-receipts/GEF-OPT-FREQ-001. Submission gate CLOSED, execution/optimization/frequency/independent scientific and archive gates open. Keep running checkout unchanged; no duplicate submission. No new accepted minima yet.
+
+
+## Entry 117 — initial terminal accounting
+Flat 387325 RUNNING 15:27:16 node038; Slipped 387326 FAILED 08:44:41 exit 1:0 node038; Edge 387327 COMPLETED 15:01:08 exit 0:0 node033. Slipped cause unclassified, Edge scientific acceptance pending. Read-only diagnostic only; no duplicate or retry submission, no production checkout changes while Flat active. No adsorption minimum accepted from scheduler state alone.
