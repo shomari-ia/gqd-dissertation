@@ -106,6 +106,12 @@ emit() {
                         run_id="PM6-ERLOTINIB-001" ;;
                     erlotinib_b3lyp_optfreq_v01)
                         run_id="B3LYP-ERLOTINIB-001" ;;
+                    erlotinib_conf_alt_001_b3lyp_optfreq_v01)
+                        run_id="B3LYP-ERLOTINIB-CONF-ALT-001" ;;
+                    erlotinib_conf_alt_002_b3lyp_optfreq_v01)
+                        run_id="B3LYP-ERLOTINIB-CONF-ALT-002" ;;
+                    erlotinib_conf_alt_003_b3lyp_optfreq_v01)
+                        run_id="B3LYP-ERLOTINIB-CONF-ALT-003" ;;
                     cooh_gqd_c1_erlotinib_flat_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-ERLOTINIB-FLAT-001" ;;
                     cooh_gqd_c1_erlotinib_slipped_b3lyp_optfreq_v01)

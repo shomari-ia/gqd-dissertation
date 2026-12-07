@@ -185,3 +185,7 @@ Slipped-002 job 387497 submitted, pending in user snapshot, independent worktree
 
 ## Entry 122 — bounded Erlotinib screening completed
 50/50 embedded and eligible; 49 distinct representatives across three tested criteria; selected 46,40,38 consistently. Manifest/hash inventory in Entry 122. Independent saved-ensemble audit and candidate visual review pending before DFT; no new conformer quantum submissions. Flat 387325 running 17:45:25 node038, Slipped-002 387497 running 00:47:32 node027 at snapshot; both checkouts preserved. Edge accepted. SEP-003 final closure and generated ledger/index reconciliation pending.
+
+
+## Entry 123 — independent Erlotinib screening and visual review PASS
+All 50 saved structures independently audited; selected 046/040/038, distinct by tested criteria; 29 duplicate of 31. Six exact review files archived, reference already canonical; full ensemble and screening JSON stay on Magnolia. FIG-P1-ERL-CONF-001 research visual PASS and embedded DWSI. Three isolated opt/freq inputs prepared with reference-matched electronic/numerical method; independent local preflight and submission pending. No new accepted DFT minima. Flat 387325 running 18:01:17 node038; Slipped-002 387497 running 01:03:24 node027 at captured snapshot. No active checkout changes. Generated ledger 38; SEP-003 final closure open.

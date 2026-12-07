@@ -51,3 +51,7 @@ Researcher adopted Entry 113 proposed parallel advancement. Gefitinib production
 
 ## Entry 116 — physical core quantum archive gate CLOSED
 User-executed Magnolia size/SHA256 audit: all 34 indexed artifacts for 13 accepted core runs match archive_manifest.tsv, 4166403508 bytes; 14 logs, 14 binary checkpoints and six formatted checkpoints. 34 passed, zero failed. No regeneration or retransmission required for this gate. This does not establish new Drive mirror verification or complete SEP-003 package closure. Remaining bounded conformer validation, Drive evidence population and final integrated report/release remain open under amendment A01.
+
+
+## Entry 123 — bounded conformer screening and visual gate closed
+Independent screening audit PASS, 50/50 candidates and 49 representatives, same selected 046/040/038 across all tested thresholds; candidate 029 duplicates 031. Exact review archive and DWSI FIG-P1-ERL-CONF-001 established. Three alternative isolated DFT inputs prepared (not yet submitted). No accepted results superseded. Alternative quantum validation, integrated interpretation and final Drive/committee package closure pending.

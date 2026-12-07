@@ -1,0 +1,208 @@
+{
+  "files": {
+    "atom_map.tsv": {
+      "bytes": 618,
+      "sha256": "36a01a005bb6414c3899dedbf853f6696a59904224d369e614bad9e730fe7e0a"
+    },
+    "candidate_038.xyz": {
+      "bytes": 2777,
+      "sha256": "5020f7b6b1180ef315feebee49d86825e5d1ac0449f3a79913f9f8a92288afa6"
+    },
+    "candidate_040.xyz": {
+      "bytes": 2777,
+      "sha256": "77597fda8037e07b98ac6d4c3e12495efb2943f5eea484b0ce610bd44df1830f"
+    },
+    "candidate_046.xyz": {
+      "bytes": 2777,
+      "sha256": "d1da04e3583ce9c65a237c4507d7d63ea5f5112c1c5fd6a34b15d7eaf19857f1"
+    },
+    "embedded_and_screened.sdf": {
+      "bytes": 359825,
+      "sha256": "d7e388bfa75b55bfb802fd99b5971aa60f4305070ab8adf7a1e09006cdff0089"
+    },
+    "reference.xyz": {
+      "bytes": 2874,
+      "sha256": "d203adfb4d245f8ef5e9a33248612e348e64ad49f5b1673711fec87cc68c939a"
+    },
+    "screening.json": {
+      "bytes": 128826,
+      "sha256": "e912cb1d35d556ef96a663f55208037a5340e2a794cc65db67ac9dfe25818920"
+    }
+  },
+  "heavy_atom_mapping_1based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "numpy_version": "2.5.5",
+  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "rdkit_version": "2026.09.2",
+  "rotatable_smarts_bonds_1based": [
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      4,
+      20
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      5,
+      16
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      17,
+      20
+    ]
+  ],
+  "script_sha256": "be3bc7f7ae983d8de8e0fa764c9cb1f992f4f80054b56f67c541fe2612481f3d",
+  "seed": 20261206,
+  "source_checkout": "6f831589f9e13f458d2c1e23fc8ecc506fc26ed5",
+  "source_git_blobs": {
+    "structures/accepted/erlotinib_b3lyp_accepted.xyz": "7a376d9c51cfd8457abdd938e24eaeefc3d57a2f",
+    "structures/prepared/erlotinib_mmff94_prep_v01.mol": "b78e0d9a779d26c6e6f5f784fa71f93fbacce0c3",
+    "structures/raw/erlotinib_pubchem_cid176870_3d.sdf": "a46925eb85ef3dd161a8be18b91ba82aaa6e742c"
+  },
+  "source_sha256": {
+    "structures/accepted/erlotinib_b3lyp_accepted.xyz": "d203adfb4d245f8ef5e9a33248612e348e64ad49f5b1673711fec87cc68c939a",
+    "structures/prepared/erlotinib_mmff94_prep_v01.mol": "7342e15fce9c13a399dd6fa4b2bf14694011c708986a0a9bcdfc89886f34e701",
+    "structures/raw/erlotinib_pubchem_cid176870_3d.sdf": "9e776f75f2a17693890715f5df6e0569ae73b0c8ed3fa150d099f8f0a047e1dc"
+  },
+  "symmetry_map_count": 1,
+  "torsions_1based": [
+    [
+      15,
+      1,
+      10,
+      11
+    ],
+    [
+      15,
+      1,
+      10,
+      12
+    ],
+    [
+      10,
+      1,
+      15,
+      19
+    ],
+    [
+      17,
+      2,
+      11,
+      10
+    ],
+    [
+      17,
+      2,
+      11,
+      14
+    ],
+    [
+      11,
+      2,
+      17,
+      20
+    ],
+    [
+      26,
+      3,
+      19,
+      15
+    ],
+    [
+      27,
+      4,
+      20,
+      17
+    ],
+    [
+      16,
+      5,
+      13,
+      7
+    ],
+    [
+      16,
+      5,
+      13,
+      8
+    ],
+    [
+      13,
+      5,
+      16,
+      21
+    ],
+    [
+      13,
+      5,
+      16,
+      22
+    ],
+    [
+      1,
+      15,
+      19,
+      3
+    ],
+    [
+      2,
+      17,
+      20,
+      4
+    ]
+  ]
+}

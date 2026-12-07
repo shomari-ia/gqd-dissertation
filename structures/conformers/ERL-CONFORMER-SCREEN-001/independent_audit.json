@@ -1,0 +1,90 @@
+{
+  "archive_sha256": {
+    "atom_map.tsv": "36a01a005bb6414c3899dedbf853f6696a59904224d369e614bad9e730fe7e0a",
+    "candidate_038.xyz": "5020f7b6b1180ef315feebee49d86825e5d1ac0449f3a79913f9f8a92288afa6",
+    "candidate_040.xyz": "77597fda8037e07b98ac6d4c3e12495efb2943f5eea484b0ce610bd44df1830f",
+    "candidate_046.xyz": "d1da04e3583ce9c65a237c4507d7d63ea5f5112c1c5fd6a34b15d7eaf19857f1",
+    "embedded_and_screened.sdf": "d7e388bfa75b55bfb802fd99b5971aa60f4305070ab8adf7a1e09006cdff0089",
+    "manifest.json": "651ba3e9c28a5f7c3df6fd4bf91db5299b8a18a4df1e29f7db7ff01cdee84e7b",
+    "reference.xyz": "d203adfb4d245f8ef5e9a33248612e348e64ad49f5b1673711fec87cc68c939a",
+    "screening.json": "e912cb1d35d556ef96a663f55208037a5340e2a794cc65db67ac9dfe25818920"
+  },
+  "audit_script_sha256": "fd0f700dbe7c57aa248d5d85014a2952b7e373717cca455b2254bd103961f946",
+  "count": 50,
+  "exact_mutual_comparisons": {
+    "40:38": [
+      2.006852097133562,
+      172.37046903625009
+    ],
+    "46:38": [
+      2.0118932601449644,
+      175.63068750691286
+    ],
+    "46:40": [
+      1.3669099703750636,
+      122.54169985199144
+    ]
+  },
+  "exact_reference_comparisons": {
+    "38": [
+      1.9989268572293353,
+      161.82817626184263
+    ],
+    "40": [
+      2.2544791742414794,
+      133.7099372462152
+    ],
+    "46": [
+      2.2957021472842145,
+      121.22363809692432
+    ]
+  },
+  "excluded_primary": [
+    {
+      "classification": "duplicate_of_31",
+      "id": 29
+    }
+  ],
+  "rdkit_version": "2026.09.2",
+  "rounded_sdf_rmsd_max_error_A": 3.291776359581659e-05,
+  "rounded_sdf_torsion_max_error_deg": 0.013827706102063075,
+  "sdf_energy_max_error_kcal_mol": 6.486548743822595e-05,
+  "selected": [
+    46,
+    40,
+    38
+  ],
+  "status": "INDEPENDENT_SCREENING_QC_PASS_VISUAL_REVIEW_PENDING",
+  "threshold_sensitivity": [
+    {
+      "representatives": 49,
+      "rmsd_A": 0.35,
+      "top3": [
+        46,
+        40,
+        38
+      ],
+      "torsion_deg": 20
+    },
+    {
+      "representatives": 49,
+      "rmsd_A": 0.5,
+      "top3": [
+        46,
+        40,
+        38
+      ],
+      "torsion_deg": 30
+    },
+    {
+      "representatives": 49,
+      "rmsd_A": 0.75,
+      "top3": [
+        46,
+        40,
+        38
+      ],
+      "torsion_deg": 45
+    }
+  ]
+}
