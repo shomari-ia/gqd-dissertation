@@ -59,3 +59,7 @@ Independent screening audit PASS, 50/50 candidates and 49 representatives, same 
 
 ## Entry 124 — bounded quantum validation underway and core evidence transfer index
 Three alternative isolated opt/freq jobs 387583/387584/387585 submitted successfully. Reference thermochemistry and terminal candidate scientific QC pending. docs/SEP-003_core_quantum_archive.tsv is an exact 34-row subset (13 core run IDs, 4166403508 bytes) of the canonical archive index, corresponding to previously verified Entry 116 physical evidence. 14 indexed Gaussian logs total 42987805 bytes; original checkpoint archive retained in place. This index is not a new physical verification or Drive package upload. Prioritize core logs and compact supporting records for committee package staging; no automatic bulk checkpoint transfer. SEP-003 final closure remains open.
+
+
+## Entry 125 — reference thermochemistry verified; core-log staging next
+Reference identity/frequency/thermochemistry QC PASS (298.15 K/1 atm, Gibbs -1317.040903 Ha, 150 positive frequencies). Three alternative jobs running. Next stage copies of 14 core Gaussian logs, total 42987805 bytes, from the 34-row verified index into new external staging directory with compact documentation and checksums. Full 4.17 GB archive stays preserved. Staging/Drive transfer not yet executed; alternative quantum acceptance and final integrated SEP-003 release remain open.

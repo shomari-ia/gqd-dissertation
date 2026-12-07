@@ -193,3 +193,7 @@ All 50 saved structures independently audited; selected 046/040/038, distinct by
 
 ## Entry 124 — bounded Erlotinib DFT submission PASS
 ALT-001/046 387583 running node058, ALT-002/040 387584 pending None, ALT-003/038 387585 pending Priority at captured submission snapshot. Gefitinib Flat 387325 running 19:08:34 node038; Slipped-002 387497 running 02:10:41 node027. Five active jobs, all three checkouts preserved. Validation checkout pinned 189b8b8464988b583e3996622886c4bc3197d870. Actual terminal evidence and scientific acceptance pending, no new generated ledger rows (38). SEP-003 core transfer index prepared; reference thermochemistry verification, conformer comparison and Drive package closure pending.
+
+
+## Entry 125 — Erlotinib reference thermochemistry verified; five jobs running
+Accepted reference original log SHA256 matched; B3LYP-D3(BJ)/6-31G(d,p), SMD water, 298.15 K/1 atm, 52 atoms neutral singlet, converged optimization, 150 positive modes (min 14.3361 cm^-1), Gibbs -1317.040903 Ha independently verified. ZPE .420518 Ha, Gibbs correction .359949 Ha. Reference gate closed. At captured accounting all five jobs running: Gefitinib Flat 387325 node038 19:21:05, Slipped-002 387497 node027 02:23:12; Erlotinib ALT-001 387583 node058 00:12:31, ALT-002 387584 and ALT-003 387585 node026 00:12:29. All three checkouts preserved. No new accepted quantum results, last generated ledger 38. Next external SEP-003 core-log staging; actual terminal acceptance and final Drive/committee closure pending.

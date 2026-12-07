@@ -36,3 +36,7 @@ All 50 saved SDFs, 8 original hashes and exact selected XYZ lineage passed. Inde
 
 ## Entry 124 — three bounded alternative opt/freq jobs submitted
 Independent exact input and wrapper checks PASS. ALT-001 candidate 046 job 387583, ALT-002 candidate 040 job 387584, ALT-003 candidate 038 job 387585. Validation worktree /ddnlus/r2751/gqd-erlotinib-conformer-dft pinned 189b8b8464988b583e3996622886c4bc3197d870, receipt /ddnlus/r2751/gqd-submission-receipts/ERL-CONFORMER-DFT-001. One running and two pending in initial snapshot. All three worktrees preserved. No new submission or accepted quantum result; next verify reference T/P, route and frequency evidence then terminal candidate acceptance/deduplication and Gibbs comparison.
+
+
+## Entry 125 — accepted reference thermochemistry gate CLOSED
+Original archive log erlotinib_b3lyp_optfreq_v01.run001.log SHA256 042787f2a35a5ff283eafb0d8fab152d3fcb02d8c123780b26f8358f4a7698a4 matches ledger/index. Raw route B3LYP/6-31G(d,p), GD3BJ, SMD-water, opt freq geom=check. Independent reference QC: neutral singlet C22H23N3O4, optdone, 150 finite positive modes, min 14.3361 cm^-1, 298.15 K, 1 atm, Gibbs -1317.040903 Ha; raw ZPE .420518 Ha and Gibbs correction .359949 Ha. Existing accepted SCF -1317.40085224 Ha from ledger. Preserve reference; no repeat. All three alternative jobs running at latest user snapshot. Compare actual terminal methods/T/P and accepted distinct minima only; harmonic soft-mode qualification retained.
