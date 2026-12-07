@@ -55,3 +55,7 @@ User-executed Magnolia size/SHA256 audit: all 34 indexed artifacts for 13 accept
 
 ## Entry 123 — bounded conformer screening and visual gate closed
 Independent screening audit PASS, 50/50 candidates and 49 representatives, same selected 046/040/038 across all tested thresholds; candidate 029 duplicates 031. Exact review archive and DWSI FIG-P1-ERL-CONF-001 established. Three alternative isolated DFT inputs prepared (not yet submitted). No accepted results superseded. Alternative quantum validation, integrated interpretation and final Drive/committee package closure pending.
+
+
+## Entry 124 — bounded quantum validation underway and core evidence transfer index
+Three alternative isolated opt/freq jobs 387583/387584/387585 submitted successfully. Reference thermochemistry and terminal candidate scientific QC pending. docs/SEP-003_core_quantum_archive.tsv is an exact 34-row subset (13 core run IDs, 4166403508 bytes) of the canonical archive index, corresponding to previously verified Entry 116 physical evidence. 14 indexed Gaussian logs total 42987805 bytes; original checkpoint archive retained in place. This index is not a new physical verification or Drive package upload. Prioritize core logs and compact supporting records for committee package staging; no automatic bulk checkpoint transfer. SEP-003 final closure remains open.

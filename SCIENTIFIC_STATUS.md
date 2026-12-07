@@ -189,3 +189,7 @@ Slipped-002 job 387497 submitted, pending in user snapshot, independent worktree
 
 ## Entry 123 — independent Erlotinib screening and visual review PASS
 All 50 saved structures independently audited; selected 046/040/038, distinct by tested criteria; 29 duplicate of 31. Six exact review files archived, reference already canonical; full ensemble and screening JSON stay on Magnolia. FIG-P1-ERL-CONF-001 research visual PASS and embedded DWSI. Three isolated opt/freq inputs prepared with reference-matched electronic/numerical method; independent local preflight and submission pending. No new accepted DFT minima. Flat 387325 running 18:01:17 node038; Slipped-002 387497 running 01:03:24 node027 at captured snapshot. No active checkout changes. Generated ledger 38; SEP-003 final closure open.
+
+
+## Entry 124 — bounded Erlotinib DFT submission PASS
+ALT-001/046 387583 running node058, ALT-002/040 387584 pending None, ALT-003/038 387585 pending Priority at captured submission snapshot. Gefitinib Flat 387325 running 19:08:34 node038; Slipped-002 387497 running 02:10:41 node027. Five active jobs, all three checkouts preserved. Validation checkout pinned 189b8b8464988b583e3996622886c4bc3197d870. Actual terminal evidence and scientific acceptance pending, no new generated ledger rows (38). SEP-003 core transfer index prepared; reference thermochemistry verification, conformer comparison and Drive package closure pending.
