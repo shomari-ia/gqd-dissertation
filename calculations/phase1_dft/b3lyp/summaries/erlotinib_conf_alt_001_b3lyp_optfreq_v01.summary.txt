@@ -1,0 +1,20 @@
+run_id          B3LYP-ERLOTINIB-CONF-ALT-001
+log_file        archive/logs/erlotinib_conf_alt_001_b3lyp_optfreq_v01.log
+log_sha256      2a6defafb8178d307d6f01119f6551ba27c9f7cb74b4aa2f104d992c4fce7ac5
+verified_at     2026-12-06T19:50:42-06:00
+route           #p opt freq B3LYP/6-31G(d,p) EmpiricalDispersion=GD3BJ SCRF=(SMD,Solvent=Water)
+charge_mult     Charge =  0 Multiplicity = 1
+n_atoms         52
+termination     NORMAL
+optimization    COMPLETED
+imag_freq       0
+scf_hartree     -1317.39456286
+zpe_hartree     0.419763
+gibbs_hartree   -1317.037448
+cp_corrected    NA
+bsse_hartree    NA
+cp_raw_complexation_kcal_mol       NA
+cp_corrected_complexation_kcal_mol NA
+cpu_time        Job cpu time:       0 days  3 hours 48 minutes 35.3 seconds.
+elapsed_time    Elapsed time:       0 days  0 hours 14 minutes 39.3 seconds.
+qc_status       PASS

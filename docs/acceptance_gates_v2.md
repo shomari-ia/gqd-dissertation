@@ -29,6 +29,9 @@ A run may remain `status=PASS` while its scientific disposition is superseded.
 | G8 | Archive integrity | Required artifacts inventoried and checksum-verified; failures preserved immutably | Missing evidence, overwrite, checksum mismatch or unassigned archive artifact |
 | G9 | Independent scientific validation | Validation separate from the program's own success message confirms the intended scientific system and decision rule | Acceptance rests only on software success markers or a builder's own report |
 
+### G6 convergence and thermochemistry clarification (Entry 127)
+Record optimization criteria for each compared stationary result. Existing isolated drug baselines and isolated Erlotinib alternatives use default optimization criteria; carrier and adsorption complexes use Tight. Preserve these established class-specific settings, disclose distinctions, and do not loosen a recovery criterion without a documented comparability decision. Low-frequency harmonic Gibbs sensitivity will be evaluated using one consistently defined quasi-RRHO protocol on comparable stationary structures before a refined Gibbs ranking; this is planned, not a replacement of existing harmonic values.
+
 ## Stage-specific requirements
 
 ### Isolated corrected GQD

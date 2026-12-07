@@ -1,0 +1,21 @@
+run_id          B3LYP-COOH-GQD-GEFITINIB-SLIPPED-002
+log_file        archive/logs/cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v02.log
+log_sha256      ebcf1f80ecc0a2e21a2640afbc37589325a94df738648fb01154fc846d6a5774
+verified_at     2026-12-07T01:50:04-06:00
+route           #p opt=(calcfc,tight,maxcycles=200,maxstep=10) freq B3LYP/6-31G(d,p) EmpiricalDispersion=GD3BJ SCRF=(SMD,Solvent=Water) Int=UltraFine NoSymm
+charge_mult     Charge =  0 Multiplicity = 1
+n_atoms         130
+termination     ABNORMAL
+optimization    NOT_COMPLETED
+imag_freq       NA
+scf_hartree     -4115.55977196
+zpe_hartree     NA
+gibbs_hartree   NA
+cp_corrected    NA
+bsse_hartree    NA
+cp_raw_complexation_kcal_mol       NA
+cp_corrected_complexation_kcal_mol NA
+cpu_time        Job cpu time:       5 days 13 hours 35 minutes  1.7 seconds.
+elapsed_time    Elapsed time:       0 days  8 hours 42 minutes 32.2 seconds.
+qc_status       FAILED
+error_line       Error termination via Lnk1e in /usr/local/apps/gaussian/g16-c02-avx2/g16/l103.exe at Mon Dec  7 01:50:01 2026.
