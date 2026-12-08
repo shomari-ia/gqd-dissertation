@@ -76,6 +76,8 @@ emit() {
                         run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-001" ;;
                     cooh_gqd_c1_gefitinib_flat_b3lyp_optrestart_v02)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-002" ;;
+                    cooh_gqd_c1_gefitinib_flat_b3lyp_optfreq_v03)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-003" ;;
                     cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-001" ;;
                     cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v02)
@@ -102,6 +104,8 @@ emit() {
                         run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-001" ;;
                     cooh_gqd_c1_gefitinib_flat_b3lyp_optrestart_v02)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-002" ;;
+                    cooh_gqd_c1_gefitinib_flat_b3lyp_optfreq_v03)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-003" ;;
                     cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-001" ;;
                     cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v02)
