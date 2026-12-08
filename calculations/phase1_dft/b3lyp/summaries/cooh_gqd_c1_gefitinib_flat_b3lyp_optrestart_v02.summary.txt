@@ -1,0 +1,21 @@
+run_id          B3LYP-COOH-GQD-GEFITINIB-FLAT-002
+log_file        archive/logs/cooh_gqd_c1_gefitinib_flat_b3lyp_optrestart_v02.log
+log_sha256      4144857e659715eabd9d29369cc99299543a89f1655d2a9e0d754de876f2fed2
+verified_at     2026-12-07T18:11:38-06:00
+route           #p Opt=(Restart,Tight,MaxCycles=400)
+charge_mult     NA
+n_atoms         130
+termination     ABNORMAL
+optimization    NOT_COMPLETED
+imag_freq       NA
+scf_hartree     NA
+zpe_hartree     NA
+gibbs_hartree   NA
+cp_corrected    NA
+bsse_hartree    NA
+cp_raw_complexation_kcal_mol       NA
+cp_corrected_complexation_kcal_mol NA
+cpu_time        NA
+elapsed_time    NA
+qc_status       FAILED
+error_line       Error termination in NtrErr:
