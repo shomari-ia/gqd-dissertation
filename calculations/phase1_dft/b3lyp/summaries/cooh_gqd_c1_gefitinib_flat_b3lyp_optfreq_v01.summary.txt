@@ -1,0 +1,21 @@
+run_id          B3LYP-COOH-GQD-GEFITINIB-FLAT-001
+log_file        archive/logs/cooh_gqd_c1_gefitinib_flat_b3lyp_optfreq_v01.log
+log_sha256      d31bd9a35a1a95964b106d4e921e41127880bd81d41d2f4a41d8bbe42d4b540e
+verified_at     2026-12-07T10:16:10-06:00
+route           #p opt=(calcfc,tight,maxcycles=200) freq B3LYP/6-31G(d,p) EmpiricalDispersion=GD3BJ SCRF=(SMD,Solvent=Water) Int=UltraFine NoSymm
+charge_mult     Charge =  0 Multiplicity = 1
+n_atoms         130
+termination     ABNORMAL
+optimization    NOT_COMPLETED
+imag_freq       NA
+scf_hartree     -4115.56238695
+zpe_hartree     NA
+gibbs_hartree   NA
+cp_corrected    NA
+bsse_hartree    NA
+cp_raw_complexation_kcal_mol       NA
+cp_corrected_complexation_kcal_mol NA
+cpu_time        Job cpu time:      21 days  9 hours 30 minutes  6.8 seconds.
+elapsed_time    Elapsed time:       1 days 10 hours  4 minutes 59.0 seconds.
+qc_status       FAILED
+error_line       Error termination request processed by link 9999.
