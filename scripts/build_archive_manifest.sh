@@ -82,6 +82,8 @@ emit() {
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-001" ;;
                     cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v02)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-002" ;;
+                    cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v03)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-003" ;;
                     cooh_gqd_c1_gefitinib_edge_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-001" ;;
                     gefitinib_pm6_opt_v01)
@@ -110,6 +112,8 @@ emit() {
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-001" ;;
                     cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v02)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-002" ;;
+                    cooh_gqd_c1_gefitinib_slipped_b3lyp_optfreq_v03)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-003" ;;
                     cooh_gqd_c1_gefitinib_edge_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-001" ;;
                     abt737_pm6_opt_v01)
