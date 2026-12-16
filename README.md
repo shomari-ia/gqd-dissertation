@@ -51,8 +51,8 @@ ABT-737 (Bcl-2 inhibitors).
 | **II** | Does the carboxyl protonation state release the drug in the acidic tumor environment? | pH-dependent DFT, ΔΔG, relaxed PES scans |
 | **III** | Does the released drug still engage its protein target? | AutoDock Vina, GROMACS, MM/PBSA |
 
-Only Phase I is scaffolded in this repository. Phase II and III directories are
-created when that work begins, not before.
+Only Phase I is scaffolded in this repository. Phase II and III directories will be
+created when that work begins.
 
 ---
 
