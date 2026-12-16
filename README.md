@@ -58,7 +58,7 @@ created when that work begins, not before.
 
 ## Computational Environment
 
-MCSR - Mississippi Center for Supercomputing Research for Gaussian Production
+MCSR - Mississippi Center for Supercomputing Research is used for Gaussian production
 
 **Historical / currently preserved execution layer**
 
