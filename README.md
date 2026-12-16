@@ -64,7 +64,7 @@ MCSR - Mississippi Center for Supercomputing Research for Gaussian Production
 
 - **Cluster:** Maple, Mississippi Center for Supercomputing Research (MCSR)
 - **Scheduler:** OpenPBS
-- **Gaussian build used for accepted historical/current Maple work:** Gaussian 16 Rev C.01 / `g16-c01-avx2`
+- **Gaussian build reported by MCSR:** Gaussian 16 Rev C.01 / `g16-c01-avx2`
 - **Established DFT allocation:** 16 cores, 32 GB
 - **Submission wrapper:** `scripts/run_gaussian.pbs` — retained as the historical Maple execution layer and must not be overwritten.
 
