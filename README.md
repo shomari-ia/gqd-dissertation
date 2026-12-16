@@ -58,7 +58,7 @@ created when that work begins, not before.
 
 ## Computational Environment
 
-The MCSR execution-environment transition has been validated and closed for Gaussian production.
+The MCSR - Mississippi Center for Supercomputing Research for Gaussian production.
 
 **Historical / currently preserved execution layer**
 
@@ -109,7 +109,7 @@ run_notes.tsv                     hand-maintained scientific disposition/notes
 
 ## Reproducing a Calculation 
 
-Historical Maple examples below are retained for provenance. New Gaussian production uses the validated Magnolia/Slurm execution layer.
+Maple: historical Maple examples below are retained for provenance. Magnolia: New Gaussian production uses the validated Magnolia/Slurm execution layer.
 
 ```bash
 # 1. Commit the input before submitting (the run log records the commit hash)
