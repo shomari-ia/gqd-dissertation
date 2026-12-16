@@ -58,7 +58,7 @@ created when that work begins, not before.
 
 ## Computational Environment
 
-The MCSR - Mississippi Center for Supercomputing Research for Gaussian production.
+MCSR - Mississippi Center for Supercomputing Research for Gaussian Production
 
 **Historical / currently preserved execution layer**
 
