@@ -112,7 +112,7 @@ Maple is closed to new Gaussian production work. Historical Maple results remain
 4. Continue the locked Phase I sequence with Gefitinib after the Erlotinib validation gates are closed.
 5. Apply Acceptance Gates v2.0 to every promotion, hold, failure, supersession, and committee-facing claim.
 
-## Committee-facing interpretation
+## Committee Notes
 
 The earlier structural criticism applied to the historical GQD lineage and was scientifically valid. That lineage is no longer used as the current carrier model. The underlying structure was rebuilt deterministically, the corrected alternatives were independently validated and recomputed, and Class-1/C1 was selected as the authoritative production baseline.
 
