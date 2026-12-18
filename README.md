@@ -60,7 +60,7 @@ created when that work begins.
 
 MCSR - Mississippi Center for Supercomputing Research is used for Gaussian production
 
-**Historical / currently preserved execution layer**
+**Historical / Preserved Enivironment**
 
 - **Cluster:** Maple, Mississippi Center for Supercomputing Research (MCSR)
 - **Scheduler:** OpenPBS
