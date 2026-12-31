@@ -1,6 +1,6 @@
 # GQD Dissertation — Current Scientific Status
 
-**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–137, below)**
+**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–138, below)**
 
 **Purpose:** Canonical current-state summary for scientific decisions, committee reporting, and evidence-package generation.
 
@@ -200,3 +200,6 @@ Accepted reference original log SHA256 matched; B3LYP-D3(BJ)/6-31G(d,p), SMD wat
 
 ## Entries 126–137 — current checkpoint (2026-12-31 UTC; supersedes prior pending-status statements)
 SEP-003 Erlotinib CLOSED within sampled-pose scientific and verified core-evidence scope (Entry 136, 21/21 Drive metadata SHA256/size matches; full archive cloud mirror and quasi-RRHO remain separate, no external committee submission). Canonical archive reconciliation Entry 133/134: 47 generated quantum rows, 120 physical artifacts; two accepted validation-only Erlotinib conformer alternatives and one retained failed diagnostic, no production baseline replacement. Gefitinib Flat-003 and Edge-001 are accepted adsorption minima, each 384 positive frequencies; Flat SCF -4115.56238697 Ha/G -4114.658899 Ha, Edge -4115.50918632 Ha/G -4114.617304 Ha. Slipped-001/002/003 are retained diagnostics. Slipped-003 job 393187 FAILED L9999 after 400 Cartesian cycles, no frequency/Gibbs; terminal hashes verified and exact metadata/3 diagnostic geometries registered. Recurring near-Flat geometry, steps 389/396 drug-heavy RMSD to Flat 0.02433 Å and mutual 0.000003218 Å, supports approach to basal region but no independent stationary point or formal basin equivalence. Stop automatic recovery. Generated ledger/physical archive reconciliation of one additional terminal run/two physical raw artifacts pending; no downstream release yet. Recommend explicit two-minimum advancement after reconciliation and researcher approval. See LAB_JOURNAL Entry 137 and docs/gefitinib_slipped_003_diagnostic_review.md. Preserve locked C1 carrier, drug order, three initial-pose lineages and original worktrees.
+
+## Entry 138 — incremental archive/ledger reconciliation CLOSED (2026-12-31 UTC)
+RECONCILIATION-002 physical archive and generated canonical records reconciled: 48 run records, 122 verified raw artifacts, 7,595,567,606 bytes. Previous 47/120 records unchanged. New Slipped-003 run FAILED / RETAINED_DIAGNOSTIC and its log/checkpoint only; both reconstructed generated TSV digests match Magnolia exactly. Two-minimum Gefitinib scientific advancement (Flat-003, Edge-001) remains HOLD pending explicit researcher approval, with Slipped unresolved and no additional automatic recovery. SEP-003 remains CLOSED within defined scientific/core evidence scope. No additional calculation released; full Drive archive mirror and consistent quasi-RRHO remain separate.
