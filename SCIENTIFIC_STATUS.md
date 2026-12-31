@@ -1,6 +1,6 @@
 # GQD Dissertation — Current Scientific Status
 
-**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–139, below)**
+**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–140, below)**
 
 **Purpose:** Canonical current-state summary for scientific decisions, committee reporting, and evidence-package generation.
 
@@ -206,3 +206,6 @@ RECONCILIATION-002 physical archive and generated canonical records reconciled: 
 
 ## Entry 139 — researcher-approved two-minimum Gefitinib energetic preparation (2026-12-31 UTC)
 Flat-003 and Edge-001 released for five controlled downstream input preparations only (two gas-phase BSSE and three M06-2X SMD single points, including isolated Gefitinib). Actual Magnolia preflight and separate submission authorization pending. Slipped-001/002/003 remain retained diagnostics, not a third minimum or formal basin equivalence. No further automatic recovery, scope expansion, or next-drug release. Local exact coordinate, fragment, topology, method, naming and checksum QC PASS; see docs/gefitinib_energetics_preflight.md and calculations/phase1_dft/gefitinib_energetics_preflight.tsv. Existing M06 C1 energy reference eligible conditionally on original physical log verification; historical checkpoint digest discrepancy retained, no dependency. Entry 138 48/122 generated records unchanged; SEP-003 remains CLOSED within defined scientific/core evidence scope.
+
+## Entry 140 — Magnolia energetic preflight PASS (2026-12-31 UTC)
+At 19:08:12 UTC, separate clean detached worktree gqd-gefitinib-energetics-001 pinned to Entry 139 d55dea3fd499ce4e200f8dbbfc94502f34c28b17; five static input hashes/atom counts/graphs matched the manifest, all five physical reference logs PASS, duplicate-job and registered-worktree collision checks PASS; no active user jobs, no submission. Method-matched C1 M06 electronic reference verified for reuse; historical checkpoint discrepancy retained and not used. Five prepared runs preflight-qualified; explicit submission authorization pending. Preserve the pinned production worktree, Entry 138 generated ledger/archive (48/122), accepted two-minimum scope and Slipped diagnostics. SEP-003 CLOSED within defined scientific/core evidence scope.
