@@ -86,6 +86,16 @@ emit() {
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-003" ;;
                     cooh_gqd_c1_gefitinib_edge_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-001" ;;
+                    cooh_gqd_c1_gefitinib_flat_b3lyp_bsse_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-BSSE-001" ;;
+                    cooh_gqd_c1_gefitinib_edge_b3lyp_bsse_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-BSSE-001" ;;
+                    gefitinib_m062x_smd_sp_v01)
+                        run_id="M062X-GEFITINIB-001" ;;
+                    cooh_gqd_c1_gefitinib_flat_m062x_smd_sp_v01)
+                        run_id="M062X-COOH-GQD-GEFITINIB-FLAT-001" ;;
+                    cooh_gqd_c1_gefitinib_edge_m062x_smd_sp_v01)
+                        run_id="M062X-COOH-GQD-GEFITINIB-EDGE-001" ;;
                     gefitinib_pm6_opt_v01)
                         run_id="PM6-GEFITINIB-${run_number}" ;;
                     gefitinib_b3lyp_optfreq_v01)
@@ -116,6 +126,16 @@ emit() {
                         run_id="B3LYP-COOH-GQD-GEFITINIB-SLIPPED-003" ;;
                     cooh_gqd_c1_gefitinib_edge_b3lyp_optfreq_v01)
                         run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-001" ;;
+                    cooh_gqd_c1_gefitinib_flat_b3lyp_bsse_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-FLAT-BSSE-001" ;;
+                    cooh_gqd_c1_gefitinib_edge_b3lyp_bsse_v01)
+                        run_id="B3LYP-COOH-GQD-GEFITINIB-EDGE-BSSE-001" ;;
+                    gefitinib_m062x_smd_sp_v01)
+                        run_id="M062X-GEFITINIB-001" ;;
+                    cooh_gqd_c1_gefitinib_flat_m062x_smd_sp_v01)
+                        run_id="M062X-COOH-GQD-GEFITINIB-FLAT-001" ;;
+                    cooh_gqd_c1_gefitinib_edge_m062x_smd_sp_v01)
+                        run_id="M062X-COOH-GQD-GEFITINIB-EDGE-001" ;;
                     abt737_pm6_opt_v01)
                         run_id="PM6-ABT737-002" ;;
                     abt737_b3lyp_optfreq_v01)

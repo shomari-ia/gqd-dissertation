@@ -1,6 +1,6 @@
 # GQD Dissertation — Current Scientific Status
 
-**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–138, below)**
+**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–139, below)**
 
 **Purpose:** Canonical current-state summary for scientific decisions, committee reporting, and evidence-package generation.
 
@@ -203,3 +203,6 @@ SEP-003 Erlotinib CLOSED within sampled-pose scientific and verified core-eviden
 
 ## Entry 138 — incremental archive/ledger reconciliation CLOSED (2026-12-31 UTC)
 RECONCILIATION-002 physical archive and generated canonical records reconciled: 48 run records, 122 verified raw artifacts, 7,595,567,606 bytes. Previous 47/120 records unchanged. New Slipped-003 run FAILED / RETAINED_DIAGNOSTIC and its log/checkpoint only; both reconstructed generated TSV digests match Magnolia exactly. Two-minimum Gefitinib scientific advancement (Flat-003, Edge-001) remains HOLD pending explicit researcher approval, with Slipped unresolved and no additional automatic recovery. SEP-003 remains CLOSED within defined scientific/core evidence scope. No additional calculation released; full Drive archive mirror and consistent quasi-RRHO remain separate.
+
+## Entry 139 — researcher-approved two-minimum Gefitinib energetic preparation (2026-12-31 UTC)
+Flat-003 and Edge-001 released for five controlled downstream input preparations only (two gas-phase BSSE and three M06-2X SMD single points, including isolated Gefitinib). Actual Magnolia preflight and separate submission authorization pending. Slipped-001/002/003 remain retained diagnostics, not a third minimum or formal basin equivalence. No further automatic recovery, scope expansion, or next-drug release. Local exact coordinate, fragment, topology, method, naming and checksum QC PASS; see docs/gefitinib_energetics_preflight.md and calculations/phase1_dft/gefitinib_energetics_preflight.tsv. Existing M06 C1 energy reference eligible conditionally on original physical log verification; historical checkpoint digest discrepancy retained, no dependency. Entry 138 48/122 generated records unchanged; SEP-003 remains CLOSED within defined scientific/core evidence scope.
