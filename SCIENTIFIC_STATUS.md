@@ -1,6 +1,6 @@
 # GQD Dissertation — Current Scientific Status
 
-**Controlled date:** 2026-11-13
+**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–137, below)**
 
 **Purpose:** Canonical current-state summary for scientific decisions, committee reporting, and evidence-package generation.
 
@@ -197,3 +197,6 @@ ALT-001/046 387583 running node058, ALT-002/040 387584 pending None, ALT-003/038
 
 ## Entry 125 — Erlotinib reference thermochemistry verified; five jobs running
 Accepted reference original log SHA256 matched; B3LYP-D3(BJ)/6-31G(d,p), SMD water, 298.15 K/1 atm, 52 atoms neutral singlet, converged optimization, 150 positive modes (min 14.3361 cm^-1), Gibbs -1317.040903 Ha independently verified. ZPE .420518 Ha, Gibbs correction .359949 Ha. Reference gate closed. At captured accounting all five jobs running: Gefitinib Flat 387325 node038 19:21:05, Slipped-002 387497 node027 02:23:12; Erlotinib ALT-001 387583 node058 00:12:31, ALT-002 387584 and ALT-003 387585 node026 00:12:29. All three checkouts preserved. No new accepted quantum results, last generated ledger 38. Next external SEP-003 core-log staging; actual terminal acceptance and final Drive/committee closure pending.
+
+## Entries 126–137 — current checkpoint (2026-12-31 UTC; supersedes prior pending-status statements)
+SEP-003 Erlotinib CLOSED within sampled-pose scientific and verified core-evidence scope (Entry 136, 21/21 Drive metadata SHA256/size matches; full archive cloud mirror and quasi-RRHO remain separate, no external committee submission). Canonical archive reconciliation Entry 133/134: 47 generated quantum rows, 120 physical artifacts; two accepted validation-only Erlotinib conformer alternatives and one retained failed diagnostic, no production baseline replacement. Gefitinib Flat-003 and Edge-001 are accepted adsorption minima, each 384 positive frequencies; Flat SCF -4115.56238697 Ha/G -4114.658899 Ha, Edge -4115.50918632 Ha/G -4114.617304 Ha. Slipped-001/002/003 are retained diagnostics. Slipped-003 job 393187 FAILED L9999 after 400 Cartesian cycles, no frequency/Gibbs; terminal hashes verified and exact metadata/3 diagnostic geometries registered. Recurring near-Flat geometry, steps 389/396 drug-heavy RMSD to Flat 0.02433 Å and mutual 0.000003218 Å, supports approach to basal region but no independent stationary point or formal basin equivalence. Stop automatic recovery. Generated ledger/physical archive reconciliation of one additional terminal run/two physical raw artifacts pending; no downstream release yet. Recommend explicit two-minimum advancement after reconciliation and researcher approval. See LAB_JOURNAL Entry 137 and docs/gefitinib_slipped_003_diagnostic_review.md. Preserve locked C1 carrier, drug order, three initial-pose lineages and original worktrees.
