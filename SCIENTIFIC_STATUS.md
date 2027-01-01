@@ -1,6 +1,6 @@
 # GQD Dissertation — Current Scientific Status
 
-**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2026-12-31 (Entries 126–140, below)**
+**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2027-01-01 UTC (Entries 126–141, below)**
 
 **Purpose:** Canonical current-state summary for scientific decisions, committee reporting, and evidence-package generation.
 
@@ -209,3 +209,6 @@ Flat-003 and Edge-001 released for five controlled downstream input preparations
 
 ## Entry 140 — Magnolia energetic preflight PASS (2026-12-31 UTC)
 At 19:08:12 UTC, separate clean detached worktree gqd-gefitinib-energetics-001 pinned to Entry 139 d55dea3fd499ce4e200f8dbbfc94502f34c28b17; five static input hashes/atom counts/graphs matched the manifest, all five physical reference logs PASS, duplicate-job and registered-worktree collision checks PASS; no active user jobs, no submission. Method-matched C1 M06 electronic reference verified for reuse; historical checkpoint discrepancy retained and not used. Five prepared runs preflight-qualified; explicit submission authorization pending. Preserve the pinned production worktree, Entry 138 generated ledger/archive (48/122), accepted two-minimum scope and Slipped diagnostics. SEP-003 CLOSED within defined scientific/core evidence scope.
+
+## Entry 141 — Controlled Gefitinib energetic submission PASS (2027-01-01 UTC)
+At 02:49:07 UTC, Slurm acknowledged all five approved energetic validation jobs after repeat preflight PASS: Flat BSSE 426545, Edge BSSE 426546, isolated Gefitinib M06-2X 426547, Flat M06-2X 426548, Edge M06-2X 426549. All PENDING at the immediate scheduler observation (Flat BSSE None; four Priority); actual current state and terminal scientific QC unknown. Input hashes and job names match the committed manifest. Dedicated worktree remains pinned to d55dea3fd499ce4e200f8dbbfc94502f34c28b17; receipts /ddnlus/r2751/gqd-submission-receipts/GEF-ENERGETICS-001; transcribed scheduler/receipt inventory calculations/phase1_dft/gefitinib_energetics_submission.tsv. No new scientific results or terminal ledger rows (48/122 unchanged). Preserve historical carrier checkpoint discrepancy and Slipped diagnostics; no additional submissions or next-drug release. SEP-003 CLOSED within defined scope. Next: track five job IDs and independently validate terminal evidence.
