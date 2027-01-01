@@ -1,6 +1,6 @@
 # GQD Dissertation — Current Scientific Status
 
-**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2027-01-01 UTC (Entries 126–141, below)**
+**Historical controlled date:** 2026-11-13 | **Latest checkpoint: 2027-01-01 UTC (Entries 126–142, below)**
 
 **Purpose:** Canonical current-state summary for scientific decisions, committee reporting, and evidence-package generation.
 
@@ -212,3 +212,6 @@ At 19:08:12 UTC, separate clean detached worktree gqd-gefitinib-energetics-001 p
 
 ## Entry 141 — Controlled Gefitinib energetic submission PASS (2027-01-01 UTC)
 At 02:49:07 UTC, Slurm acknowledged all five approved energetic validation jobs after repeat preflight PASS: Flat BSSE 426545, Edge BSSE 426546, isolated Gefitinib M06-2X 426547, Flat M06-2X 426548, Edge M06-2X 426549. All PENDING at the immediate scheduler observation (Flat BSSE None; four Priority); actual current state and terminal scientific QC unknown. Input hashes and job names match the committed manifest. Dedicated worktree remains pinned to d55dea3fd499ce4e200f8dbbfc94502f34c28b17; receipts /ddnlus/r2751/gqd-submission-receipts/GEF-ENERGETICS-001; transcribed scheduler/receipt inventory calculations/phase1_dft/gefitinib_energetics_submission.tsv. No new scientific results or terminal ledger rows (48/122 unchanged). Preserve historical carrier checkpoint discrepancy and Slipped diagnostics; no additional submissions or next-drug release. SEP-003 CLOSED within defined scope. Next: track five job IDs and independently validate terminal evidence.
+
+## Entry 142 — Interim Gefitinib energetic execution status (2027-01-01 UTC)
+At 03:17:37 UTC user-reported scheduler accounting: 426546 Edge BSSE and 426547 isolated Gefitinib M06-2X COMPLETED 0:0, Gaussian/QC exit 0 and normal termination. Edge BSSE +0.005027609558 Ha (gas-phase raw -18.78/corrected -15.62 kcal/mol; printed five-SCF arithmetic consistent subject to full fragment sequence audit); isolated M06-2X SCF -1857.33642169 Ha. These are preliminary terminal values, not yet independently accepted. Flat BSSE 426545 and complex M06-2X 426548/426549 RUNNING. All runtime commits match Entry 139; complex M06 runtime dirty=true, other three false, cause to verify read-only. Preserve pinned worktree, no resubmission or cleanup and no new generated ledger/archive entries (48/122). SEP-003 remains closed within defined scope. Next: artifact-level terminal QC and monitor remaining three jobs.
